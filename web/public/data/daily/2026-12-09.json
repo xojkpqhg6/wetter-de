@@ -258,12 +258,12 @@
       "samples": 24
     },
     "10172": {
-      "max_c": 3.8,
-      "max_obs_utc": "2026-12-09T10:00:00Z",
+      "max_c": 7.2,
+      "max_obs_utc": "2026-12-09T19:00:00Z",
       "min_c": -0.1,
       "min_obs_utc": "2026-12-09T03:00:00Z",
       "name": "LAAGE",
-      "samples": 11
+      "samples": 18
     },
     "10180": {
       "max_c": 6.6,
@@ -1626,5 +1626,5 @@
       "samples": 24
     }
   },
-  "updated_utc": "2026-12-10T02:56:28Z"
+  "updated_utc": "2026-12-10T18:00:56Z"
 }
