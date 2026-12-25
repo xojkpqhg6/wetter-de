@@ -1,11 +1,67 @@
 {
-  "generated_utc": "2026-12-25T10:18:55Z",
+  "generated_utc": "2026-12-25T17:41:31Z",
   "periods": {
     "day": {
       "key": "2026-12-25",
       "station_count": 201,
       "hidden": 0,
       "stations": [
+        {
+          "id": "10628",
+          "name": "GEISENHEIM",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10637",
+          "name": "FRANKFURT/M",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.6,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10400",
+          "name": "DUESSELDORF",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 10.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10519",
+          "name": "BONN-ROLEBER",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 9.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10513",
+          "name": "KOELN/BONN",
+          "max_c": 12.0,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 10.0,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10200",
+          "name": "EMDEN-FLUGPLATZ",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 9.5,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10210",
+          "name": "FRIESOYTHE-ALTENOYTH",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 9.3,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
         {
           "id": "10309",
           "name": "AHAUS",
@@ -23,204 +79,516 @@
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10303",
-          "name": "LINGEN-BACCUM",
-          "max_c": 11.5,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
-          "min_c": 10.2,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10312",
-          "name": "BELM",
-          "max_c": 11.3,
-          "max_obs_utc": "2026-12-25T06:00:00Z",
-          "min_c": 9.4,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10424",
-          "name": "WERL",
-          "max_c": 11.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10321",
-          "name": "DIEPHOLZ",
-          "max_c": 11.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.2,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10400",
-          "name": "DUESSELDORF",
-          "max_c": 11.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 10.2,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10500",
-          "name": "GEILENKIRCHEN",
-          "max_c": 11.1,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
-          "min_c": 10.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10200",
-          "name": "EMDEN-FLUGPLATZ",
-          "max_c": 11.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.5,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10210",
-          "name": "FRIESOYTHE-ALTENOYTH",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.3,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10224",
-          "name": "BREMEN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.8,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10325",
-          "name": "BAD SALZUFLEN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.9,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10513",
-          "name": "KOELN/BONN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 10.0,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10410",
-          "name": "ESSEN",
-          "max_c": 10.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.5,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10628",
-          "name": "GEISENHEIM",
-          "max_c": 10.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.2,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10334",
-          "name": "WUNSTORF",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.8,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10335",
-          "name": "BUECKEBURG",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.9,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10338",
-          "name": "HANNOVER",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.9,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
           "id": "10502",
           "name": "NOERVENICH",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
           "min_c": 10.1,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10430",
-          "name": "BAD LIPPSPRINGE",
-          "max_c": 10.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.0,
+          "id": "10424",
+          "name": "WERL",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 9.8,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10442",
+          "name": "ALFELD",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.0,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10500",
+          "name": "GEILENKIRCHEN",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 10.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10520",
+          "name": "ANDERNACH",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.3,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10224",
+          "name": "BREMEN",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.8,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10303",
+          "name": "LINGEN-BACCUM",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 10.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10238",
+          "name": "BERGEN-HOHNE",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.3,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10321",
+          "name": "DIEPHOLZ",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 9.2,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10519",
-          "name": "BONN-ROLEBER",
-          "max_c": 10.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 9.2,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "id": "10338",
+          "name": "HANNOVER",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.9,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
           "id": "10126",
           "name": "WITTMUNDHAVEN",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
           "min_c": 8.8,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10433",
-          "name": "LUEDGE",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.3,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10637",
-          "name": "FRANKFURT/M",
-          "max_c": 10.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.6,
+          "id": "10312",
+          "name": "BELM",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
+          "min_c": 9.4,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10441",
-          "name": "SCHAUENBURG-ELGERSH.",
-          "max_c": 10.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.2,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
+          "id": "10348",
+          "name": "BRAUNSCHWG.",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 8.6,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
-          "id": "10505",
-          "name": "AACHEN-ORSBACH",
-          "max_c": 10.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.9,
+          "id": "10444",
+          "name": "GOETTINGEN",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 8.2,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10641",
+          "name": "OFFENBACH-WETTERPARK",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.0,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
           "id": "10139",
           "name": "BREMERVOERDE",
-          "max_c": 9.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
           "min_c": 8.7,
           "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10334",
+          "name": "WUNSTORF",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.8,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10343",
+          "name": "CELLE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.3,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10439",
+          "name": "FRITZLAR",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.0,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10454",
+          "name": "WERNIGERODE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.6,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10532",
+          "name": "GIESSEN",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.6,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10235",
+          "name": "SOLTAU",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.4,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10335",
+          "name": "BUECKEBURG",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.9,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10410",
+          "name": "ESSEN",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 9.5,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10146",
+          "name": "QUICKBORN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 8.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10147",
+          "name": "HAMBURG-FU.",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.9,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10325",
+          "name": "BAD SALZUFLEN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 8.9,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10430",
+          "name": "BAD LIPPSPRINGE",
+          "max_c": 11.0,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 9.0,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10441",
+          "name": "SCHAUENBURG-ELGERSH.",
+          "max_c": 11.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.2,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10246",
+          "name": "FASSBERG",
+          "max_c": 10.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.7,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10805",
+          "name": "LAHR",
+          "max_c": 10.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.1,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10505",
+          "name": "AACHEN-ORSBACH",
+          "max_c": 10.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.9,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10249",
+          "name": "BOIZENBURG",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.2,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10433",
+          "name": "LUEDGE",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.3,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10729",
+          "name": "MANNHEIM",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.5,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10803",
+          "name": "FREIBURG",
+          "max_c": 10.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.3,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10542",
+          "name": "BAD HERSFELD",
+          "max_c": 10.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.5,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10131",
+          "name": "CUXHAVEN",
+          "max_c": 10.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 8.6,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10142",
+          "name": "ITZEHOE",
+          "max_c": 10.3,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 8.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10460",
+          "name": "ARTERN",
+          "max_c": 10.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.8,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10033",
+          "name": "FLENSBURG",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.3,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10129",
+          "name": "BREMERHAVEN",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.8,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10418",
+          "name": "LUEDENSCHEID",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 7.8,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10449",
+          "name": "LEINEFELDE",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.7,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10042",
+          "name": "OLPENITZ",
+          "max_c": 10.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.1,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10046",
+          "name": "KIEL-H.",
+          "max_c": 10.1,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 7.2,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10113",
+          "name": "NORDERNEY",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 8.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10136",
+          "name": "NORDHOLZ",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.8,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10150",
+          "name": "DOERNICK",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.7,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10253",
+          "name": "LUECHOW",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.3,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10655",
+          "name": "WUERZBURG",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.1,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10022",
+          "name": "LECK",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.7,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10037",
+          "name": "SCHLESWIG-JAGEL",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.4,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10038",
+          "name": "HOHN",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.5,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10609",
+          "name": "TRIER",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.8,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10658",
+          "name": "KISSINGEN",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.7,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10356",
+          "name": "UMMENDORF",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.5,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10361",
+          "name": "MAGDEBURG",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.2,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10537",
+          "name": "NEU-ULRICHSTEIN",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 7.0,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10540",
+          "name": "EISENACH",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.3,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10554",
+          "name": "ERFURT",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.1,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10035",
+          "name": "SCHLESWIG",
+          "max_c": 9.7,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.3,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10458",
+          "name": "HARZGERODE",
+          "max_c": 9.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.2,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10731",
+          "name": "RHEINSTETTEN",
+          "max_c": 9.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.4,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
           "id": "10015",
@@ -231,564 +599,548 @@
           "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
-          "id": "10444",
-          "name": "GOETTINGEN",
+          "id": "10359",
+          "name": "GARDELEGEN",
           "max_c": 9.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.2,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10532",
-          "name": "GIESSEN",
-          "max_c": 9.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.6,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10641",
-          "name": "OFFENBACH-WETTERPARK",
-          "max_c": 9.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10129",
-          "name": "BREMERHAVEN",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10235",
-          "name": "SOLTAU",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.4,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10442",
-          "name": "ALFELD",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 8.0,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10131",
-          "name": "CUXHAVEN",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.6,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10142",
-          "name": "ITZEHOE",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10418",
-          "name": "LUEDENSCHEID",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10343",
-          "name": "CELLE",
-          "max_c": 9.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.3,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10238",
-          "name": "BERGEN-HOHNE",
-          "max_c": 9.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.3,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10520",
-          "name": "ANDERNACH",
-          "max_c": 9.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.3,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.1,
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10113",
-          "name": "NORDERNEY",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 8.2,
+          "id": "10506",
+          "name": "NUERBURG-BARWEILER",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.8,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10146",
-          "name": "QUICKBORN",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.0,
+          "id": "10618",
+          "name": "IDAR-OBERSTEIN",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.5,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10147",
-          "name": "HAMBURG-FU.",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.9,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "id": "10675",
+          "name": "BAMBERG",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 7.0,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10348",
-          "name": "BRAUNSCHWG.",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 8.6,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10439",
-          "name": "FRITZLAR",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 8.0,
+          "id": "10739",
+          "name": "STUTTGART-SCHN.",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 6.4,
           "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10542",
-          "name": "BAD HERSFELD",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.5,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
           "id": "10020",
           "name": "LIST/SYLT",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 6.6,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
-          "id": "10136",
-          "name": "NORDHOLZ",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.8,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10460",
-          "name": "ARTERN",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 7.8,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10803",
-          "name": "FREIBURG",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.3,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10454",
-          "name": "WERNIGERODE",
-          "max_c": 8.9,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 7.6,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10655",
-          "name": "WUERZBURG",
-          "max_c": 8.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10038",
-          "name": "HOHN",
-          "max_c": 8.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.5,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10130",
-          "name": "ELPERSBUETTEL",
-          "max_c": 8.8,
-          "max_obs_utc": "2026-12-25T06:00:00Z",
-          "min_c": 7.8,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
+          "id": "10452",
+          "name": "BRAUNLAGE",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
           "id": "10736",
           "name": "MUEHLACKER",
-          "max_c": 8.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
           "min_c": 7.3,
           "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
-          "id": "10805",
-          "name": "LAHR",
-          "max_c": 8.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
+          "id": "10161",
+          "name": "BOLTENHAGEN",
+          "max_c": 9.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.3,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10548",
+          "name": "MEININGEN",
+          "max_c": 9.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
           "id": "10124",
           "name": "LEUCHTTURM A. WESER",
-          "max_c": 8.7,
-          "max_obs_utc": "2026-12-25T03:00:00Z",
+          "max_c": 9.2,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 8.0,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
-          "id": "10022",
-          "name": "LECK",
-          "max_c": 8.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.7,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "id": "10469",
+          "name": "LEIPZIG/SCHKEUDITZ",
+          "max_c": 9.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.4,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10037",
-          "name": "SCHLESWIG-JAGEL",
-          "max_c": 8.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "id": "10565",
+          "name": "OSTERFELD",
+          "max_c": 9.2,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 7.4,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "min_obs_utc": "2026-12-25T07:00:00Z"
         },
         {
-          "id": "10449",
-          "name": "LEINEFELDE",
-          "max_c": 8.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.7,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
+          "id": "10929",
+          "name": "KONSTANZ",
+          "max_c": 9.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 5.7,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
         },
         {
-          "id": "10035",
-          "name": "SCHLESWIG",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.3,
+          "id": "10646",
+          "name": "NEUHUETTEN/SPESSART",
+          "max_c": 9.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.5,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10246",
-          "name": "FASSBERG",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.7,
+          "id": "10738",
+          "name": "STUTTGART-ECHT.",
+          "max_c": 9.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.1,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10261",
+          "name": "SEEHAUSEN",
+          "max_c": 9.0,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 7.1,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10471",
+          "name": "LEIPZIG",
+          "max_c": 9.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.9,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
           "id": "10526",
           "name": "B.MARIENBG.",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 9.0,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
           "min_c": 6.4,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10033",
-          "name": "FLENSBURG",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.3,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10356",
-          "name": "UMMENDORF",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 7.5,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10506",
-          "name": "NUERBURG-BARWEILER",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10537",
-          "name": "NEU-ULRICHSTEIN",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.0,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10540",
-          "name": "EISENACH",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 7.3,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10658",
-          "name": "KISSINGEN",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.7,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10361",
-          "name": "MAGDEBURG",
-          "max_c": 8.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.2,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10729",
-          "name": "MANNHEIM",
-          "max_c": 8.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.5,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10249",
-          "name": "BOIZENBURG",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.2,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10253",
-          "name": "LUECHOW",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.3,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10565",
-          "name": "OSTERFELD",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 7.4,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10609",
-          "name": "TRIER",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10731",
-          "name": "RHEINSTETTEN",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.4,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10739",
-          "name": "STUTTGART-SCHN.",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.4,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10042",
-          "name": "OLPENITZ",
-          "max_c": 8.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10046",
-          "name": "KIEL-H.",
-          "max_c": 8.1,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.2,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10554",
-          "name": "ERFURT",
-          "max_c": 8.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10567",
-          "name": "GERA",
-          "max_c": 8.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 7.2,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10028",
-          "name": "ST. PETER ORDING",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T08:00:00Z",
-          "min_c": 7.4,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10150",
-          "name": "DOERNICK",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.7,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10359",
-          "name": "GARDELEGEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10569",
-          "name": "PLAUEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.2,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10618",
-          "name": "IDAR-OBERSTEIN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.5,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
           "id": "10708",
           "name": "SAARBRUECKEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 9.0,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
           "min_c": 6.2,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10469",
-          "name": "LEIPZIG/SCHKEUDITZ",
-          "max_c": 7.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.4,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10471",
-          "name": "LEIPZIG",
-          "max_c": 7.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.9,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10675",
-          "name": "BAMBERG",
-          "max_c": 7.9,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 7.0,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10261",
-          "name": "SEEHAUSEN",
-          "max_c": 7.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 7.1,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10704",
-          "name": "BERUS",
-          "max_c": 7.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.1,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10929",
-          "name": "KONSTANZ",
-          "max_c": 7.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.7,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
+          "id": "10130",
+          "name": "ELPERSBUETTEL",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.8,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
           "id": "10365",
           "name": "GENTHIN",
-          "max_c": 7.6,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 7.1,
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10852",
-          "name": "AUGSBURG",
-          "max_c": 7.6,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.5,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10615",
-          "name": "DEUSELBACH",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.0,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10646",
-          "name": "NEUHUETTEN/SPESSART",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.5,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
+          "id": "10567",
+          "name": "GERA",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 7.2,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
           "id": "10671",
           "name": "LAUTERTAL-OBERLAUTER",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
           "min_c": 6.2,
           "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10763",
+          "name": "NUERNBERG",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.5,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10162",
+          "name": "SCHWERIN",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.5,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10564",
+          "name": "SCHLEIZ",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.0,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10569",
+          "name": "PLAUEN",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.2,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
+        },
+        {
+          "id": "10704",
+          "name": "BERUS",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.1,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10055",
+          "name": "WESTERMARKELSDORF",
+          "max_c": 8.7,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.2,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10733",
+          "name": "WAIBSTADT",
+          "max_c": 8.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 6.6,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10742",
+          "name": "OEHRINGEN",
+          "max_c": 8.7,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 6.6,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10613",
+          "name": "BUECHEL",
+          "max_c": 8.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 6.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10776",
+          "name": "REGENSBURG",
+          "max_c": 8.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.7,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10152",
+          "name": "PELZERHAKEN",
+          "max_c": 8.5,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.9,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10615",
+          "name": "DEUSELBACH",
+          "max_c": 8.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.0,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10706",
+          "name": "THOLEY",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10761",
+          "name": "WEISSENBURG-EMETZH.",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.2,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10837",
+          "name": "LAUPHEIM",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.1,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10028",
+          "name": "ST. PETER ORDING",
+          "max_c": 8.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 7.4,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10616",
+          "name": "HAHN",
+          "max_c": 8.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 5.7,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10771",
+          "name": "KUEMMERSBRUCK",
+          "max_c": 8.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10476",
+          "name": "HOLZDORF",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.3,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10648",
+          "name": "MICHELSTADT-V.",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 5.8,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10765",
+          "name": "ROTH",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.0,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10840",
+          "name": "ULM-MAEHRINGEN",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 4.6,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10853",
+          "name": "NEUBURG/DONAU",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.6,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10170",
+          "name": "WARNEMUENDE",
+          "max_c": 8.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.5,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10788",
+          "name": "STRAUBING",
+          "max_c": 8.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 6.1,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10860",
+          "name": "INGOLSTADT",
+          "max_c": 8.1,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.6,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10376",
+          "name": "BARUTH",
+          "max_c": 8.0,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
+          "min_c": 4.8,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10480",
+          "name": "OSCHATZ",
+          "max_c": 8.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.3,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10688",
+          "name": "WEIDEN",
+          "max_c": 8.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.8,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
+        },
+        {
+          "id": "10264",
+          "name": "MARNITZ",
+          "max_c": 7.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10474",
+          "name": "WITTENBERG",
+          "max_c": 7.9,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 6.4,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10872",
+          "name": "GOTTFRIEDING",
+          "max_c": 7.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.9,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10490",
+          "name": "DOBERLUG-KIRCHHAIN",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 5.4,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10686",
+          "name": "WUNSIEDEL-SCHOENBRUN",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.3,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
+        },
+        {
+          "id": "10850",
+          "name": "HARBURG",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.8,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10852",
+          "name": "AUGSBURG",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 5.5,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10875",
+          "name": "MUEHLDORF",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.3,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10685",
+          "name": "HOF",
+          "max_c": 7.7,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.3,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
+        },
+        {
+          "id": "10870",
+          "name": "MUENCHEN-FL.",
+          "max_c": 7.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.2,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "10743",
+          "name": "NIEDERSTETTEN",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.5,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
+        },
+        {
+          "id": "10747",
+          "name": "KAISERSBACH-CRONHUET",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 5.3,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10756",
+          "name": "FEUCHTWANGEN",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.6,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10863",
+          "name": "WEIHENSTEPHAN",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 5.2,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10368",
+          "name": "WIESENBURG",
+          "max_c": 7.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 6.1,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
         },
         {
           "id": "10982",
@@ -799,172 +1151,116 @@
           "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10161",
-          "name": "BOLTENHAGEN",
+          "id": "10267",
+          "name": "KYRITZ",
           "max_c": 7.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.3,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 4.9,
+          "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10162",
-          "name": "SCHWERIN",
+          "id": "10379",
+          "name": "POTSDAM",
           "max_c": 7.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.5,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10706",
-          "name": "THOLEY",
-          "max_c": 7.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.9,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10733",
-          "name": "WAIBSTADT",
-          "max_c": 7.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.6,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10738",
-          "name": "STUTTGART-ECHT.",
-          "max_c": 7.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.1,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10152",
-          "name": "PELZERHAKEN",
-          "max_c": 7.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.0,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10742",
-          "name": "OEHRINGEN",
-          "max_c": 7.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.6,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
+          "id": "10427",
+          "name": "K.ASTEN",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 5.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10875",
-          "name": "MUEHLDORF",
-          "max_c": 7.3,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.3,
+          "id": "10577",
+          "name": "CHEMNITZ",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 5.0,
           "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10480",
-          "name": "OSCHATZ",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.3,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10564",
-          "name": "SCHLEIZ",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 6.0,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10648",
-          "name": "MICHELSTADT-V.",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.8,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10870",
-          "name": "MUENCHEN-FL.",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.2,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10872",
-          "name": "GOTTFRIEDING",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.9,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10458",
-          "name": "HARZGERODE",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.2,
+          "id": "10856",
+          "name": "LECHFELD",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 4.8,
           "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10548",
-          "name": "MEININGEN",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.9,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10761",
-          "name": "WEISSENBURG-EMETZH.",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 6.2,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10763",
-          "name": "NUERNBERG",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 6.5,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
           "id": "10865",
           "name": "MUENCHEN STADT",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 5.2,
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10055",
-          "name": "WESTERMARKELSDORF",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.2,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10452",
-          "name": "BRAUNLAGE",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.9,
+          "id": "10168",
+          "name": "GOLDBERG",
+          "max_c": 7.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 4.0,
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10490",
-          "name": "DOBERLUG-KIRCHHAIN",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.4,
+          "id": "10384",
+          "name": "BERLIN-TEMPELHOF",
+          "max_c": 7.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.7,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
+        },
+        {
+          "id": "10488",
+          "name": "DRESDEN/FLUGHAFEN",
+          "max_c": 7.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 6.0,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
+        },
+        {
+          "id": "10724",
+          "name": "WEINBIET",
+          "max_c": 7.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 4.8,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "10381",
+          "name": "BERLIN-DAHLEM",
+          "max_c": 7.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 5.1,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10385",
+          "name": "BERLIN-BRANDENBURG",
+          "max_c": 7.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 2.9,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10777",
+          "name": "GELBELSEE",
+          "max_c": 7.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 4.7,
           "min_obs_utc": "2026-12-25T06:00:00Z"
+        },
+        {
+          "id": "10172",
+          "name": "LAAGE",
+          "max_c": 7.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.2,
+          "min_obs_utc": "2026-12-25T03:00:00Z"
         },
         {
           "id": "10496",
@@ -975,179 +1271,91 @@
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10616",
-          "name": "HAHN",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.7,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10788",
-          "name": "STRAUBING",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 6.1,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10427",
-          "name": "K.ASTEN",
+          "id": "10495",
+          "name": "HOYERSWERDA",
           "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 4.1,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10613",
-          "name": "BUECHEL",
+          "id": "10534",
+          "name": "HOHERODSKOPF (VOGELS",
           "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10860",
-          "name": "INGOLSTADT",
-          "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 5.6,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10264",
-          "name": "MARNITZ",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 4.2,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10368",
-          "name": "WIESENBURG",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.1,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
+          "id": "10635",
+          "name": "KL.FELDBG./TS.",
+          "max_c": 6.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 4.0,
+          "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10476",
-          "name": "HOLZDORF",
+          "id": "10271",
+          "name": "NEURUPPIN-ALT RUPPIN",
           "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 6.3,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.9,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
           "id": "10499",
           "name": "GOERLITZ",
           "max_c": 6.8,
           "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.3,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
+          "min_c": 4.5,
+          "min_obs_utc": "2026-12-25T17:00:00Z"
         },
         {
-          "id": "10685",
-          "name": "HOF",
+          "id": "10557",
+          "name": "NEUHAUS A.R.",
           "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.3,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10688",
-          "name": "WEIDEN",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.8,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10771",
-          "name": "KUEMMERSBRUCK",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.9,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10853",
-          "name": "NEUBURG/DONAU",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 5.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.9,
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10863",
-          "name": "WEIHENSTEPHAN",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
+          "id": "10895",
+          "name": "FUERSTENZELL",
+          "max_c": 6.7,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 5.2,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10474",
-          "name": "WITTENBERG",
-          "max_c": 6.7,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.4,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
-        },
-        {
-          "id": "10488",
-          "name": "DRESDEN/FLUGHAFEN",
-          "max_c": 6.7,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 6.0,
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10495",
-          "name": "HOYERSWERDA",
+          "id": "10946",
+          "name": "KEMPTEN",
           "max_c": 6.7,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.1,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 3.4,
           "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10686",
-          "name": "WUNSIEDEL-SCHOENBRUN",
-          "max_c": 6.7,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.3,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10765",
-          "name": "ROTH",
-          "max_c": 6.7,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 6.0,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10747",
-          "name": "KAISERSBACH-CRONHUET",
+          "id": "10591",
+          "name": "LICHTENHAIN",
           "max_c": 6.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.3,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 5.4,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10170",
-          "name": "WARNEMUENDE",
-          "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 5.5,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
+          "id": "10782",
+          "name": "WALDMUENCHEN",
+          "max_c": 6.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 5.4,
+          "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10267",
-          "name": "KYRITZ",
+          "id": "10180",
+          "name": "BARTH",
           "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 4.7,
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
@@ -1159,52 +1367,20 @@
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10577",
-          "name": "CHEMNITZ",
+          "id": "10552",
+          "name": "SCHMUECKE",
           "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.0,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10776",
-          "name": "REGENSBURG",
-          "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.7,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.5,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
-          "id": "10840",
-          "name": "ULM-MAEHRINGEN",
+          "id": "10945",
+          "name": "LEUTKIRCH-HERLAZHFN.",
           "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 4.6,
           "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10856",
-          "name": "LECHFELD",
-          "max_c": 6.5,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.8,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10756",
-          "name": "FEUCHTWANGEN",
-          "max_c": 6.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.6,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10850",
-          "name": "HARBURG",
-          "max_c": 6.4,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.8,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
           "id": "10291",
@@ -1215,30 +1391,6 @@
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10724",
-          "name": "WEINBIET",
-          "max_c": 6.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.8,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10782",
-          "name": "WALDMUENCHEN",
-          "max_c": 6.3,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.4,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10837",
-          "name": "LAUPHEIM",
-          "max_c": 6.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.1,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
           "id": "10281",
           "name": "TROLLENHAGEN",
           "max_c": 6.2,
@@ -1247,44 +1399,52 @@
           "min_obs_utc": "2026-12-25T07:00:00Z"
         },
         {
-          "id": "10379",
-          "name": "POTSDAM",
+          "id": "10544",
+          "name": "WASSERKUPPE",
           "max_c": 6.2,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 6.0,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.2,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
         },
         {
-          "id": "10743",
-          "name": "NIEDERSTETTEN",
+          "id": "10815",
+          "name": "FREUDENST.",
           "max_c": 6.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 5.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.5,
+          "min_obs_utc": "2026-12-25T01:00:00Z"
+        },
+        {
+          "id": "10948",
+          "name": "OBERSTDORF",
+          "max_c": 6.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 1.7,
           "min_obs_utc": "2026-12-25T03:00:00Z"
         },
         {
-          "id": "10895",
-          "name": "FUERSTENZELL",
-          "max_c": 6.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 5.2,
+          "id": "10184",
+          "name": "GREIFSWALD",
+          "max_c": 6.1,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
+          "min_c": 3.8,
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10381",
-          "name": "BERLIN-DAHLEM",
+          "id": "10579",
+          "name": "MARIENBERG",
           "max_c": 6.1,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 5.1,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.7,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
-          "id": "10376",
-          "name": "BARUTH",
-          "max_c": 6.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.8,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
+          "id": "10836",
+          "name": "STOETTEN",
+          "max_c": 6.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.6,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
           "id": "10393",
@@ -1295,44 +1455,36 @@
           "min_obs_utc": "2026-12-25T08:00:00Z"
         },
         {
-          "id": "10591",
-          "name": "LICHTENHAIN",
-          "max_c": 6.0,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 5.4,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
+          "id": "10193",
+          "name": "UECKERMUENDE",
+          "max_c": 5.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.4,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10384",
-          "name": "BERLIN-TEMPELHOF",
+          "id": "10453",
+          "name": "BROCKEN",
           "max_c": 5.9,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.7,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10635",
-          "name": "KL.FELDBG./TS.",
-          "max_c": 5.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.0,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 2.5,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10180",
-          "name": "BARTH",
-          "max_c": 5.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.7,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
+          "id": "10963",
+          "name": "GARMISCH",
+          "max_c": 5.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.7,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
-          "id": "10777",
-          "name": "GELBELSEE",
+          "id": "10954",
+          "name": "ALTENSTADT",
           "max_c": 5.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.7,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 3.2,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
           "id": "10289",
@@ -1343,44 +1495,36 @@
           "min_obs_utc": "2026-12-25T04:00:00Z"
         },
         {
-          "id": "10946",
-          "name": "KEMPTEN",
-          "max_c": 5.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
           "id": "10091",
           "name": "ARKONA",
-          "max_c": 5.5,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
+          "max_c": 5.6,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
           "min_c": 4.8,
           "min_obs_utc": "2026-12-25T03:00:00Z"
         },
         {
-          "id": "10282",
-          "name": "FELDBERG/MECKLENBURG",
-          "max_c": 5.4,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": 4.2,
+          "id": "10268",
+          "name": "WAREN",
+          "max_c": 5.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.4,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
-          "id": "10534",
-          "name": "HOHERODSKOPF (VOGELS",
-          "max_c": 5.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.2,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
+          "id": "10827",
+          "name": "MESSSTETTEN",
+          "max_c": 5.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.1,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
-          "id": "10579",
-          "name": "MARIENBERG",
-          "max_c": 5.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.7,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
+          "id": "10282",
+          "name": "FELDBERG/MECKLENBURG",
+          "max_c": 5.5,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 4.2,
+          "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
           "id": "10796",
@@ -1395,222 +1539,78 @@
           "name": "GREIFSWALDER OIE",
           "max_c": 5.3,
           "max_obs_utc": "2026-12-25T05:00:00Z",
-          "min_c": 4.6,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10172",
-          "name": "LAAGE",
-          "max_c": 5.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.2,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10557",
-          "name": "NEUHAUS A.R.",
-          "max_c": 5.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.9,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10168",
-          "name": "GOLDBERG",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.0,
-          "min_obs_utc": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "10193",
-          "name": "UECKERMUENDE",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.4,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10268",
-          "name": "WAREN",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10385",
-          "name": "BERLIN-BRANDENBURG",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.9,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10552",
-          "name": "SCHMUECKE",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.5,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10945",
-          "name": "LEUTKIRCH-HERLAZHFN.",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 4.6,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
-        },
-        {
-          "id": "10963",
-          "name": "GARMISCH",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 3.7,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10093",
-          "name": "PUTBUS",
-          "max_c": 5.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 3.5,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10271",
-          "name": "NEURUPPIN-ALT RUPPIN",
-          "max_c": 5.0,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
-          "min_c": 3.9,
-          "min_obs_utc": "2026-12-25T06:00:00Z"
-        },
-        {
-          "id": "10827",
-          "name": "MESSSTETTEN",
-          "max_c": 5.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.1,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10836",
-          "name": "STOETTEN",
-          "max_c": 5.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.6,
-          "min_obs_utc": "2026-12-25T02:00:00Z"
-        },
-        {
-          "id": "10184",
-          "name": "GREIFSWALD",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 3.8,
-          "min_obs_utc": "2026-12-25T08:00:00Z"
-        },
-        {
-          "id": "10453",
-          "name": "BROCKEN",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.5,
-          "min_obs_utc": "2026-12-25T00:00:00Z"
-        },
-        {
-          "id": "10544",
-          "name": "WASSERKUPPE",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.2,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10815",
-          "name": "FREUDENST.",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.5,
-          "min_obs_utc": "2026-12-25T01:00:00Z"
-        },
-        {
-          "id": "10954",
-          "name": "ALTENSTADT",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.2,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
-          "id": "10574",
-          "name": "CARLSFELD",
-          "max_c": 4.2,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 3.3,
-          "min_obs_utc": "2026-12-25T07:00:00Z"
+          "min_c": 4.5,
+          "min_obs_utc": "2026-12-25T16:00:00Z"
         },
         {
           "id": "10818",
           "name": "KLIPPENECK",
-          "max_c": 4.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 5.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 2.3,
           "min_obs_utc": "2026-12-25T02:00:00Z"
         },
         {
-          "id": "10948",
-          "name": "OBERSTDORF",
-          "max_c": 3.8,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": 1.7,
-          "min_obs_utc": "2026-12-25T03:00:00Z"
+          "id": "10093",
+          "name": "PUTBUS",
+          "max_c": 5.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 3.5,
+          "min_obs_utc": "2026-12-25T02:00:00Z"
+        },
+        {
+          "id": "10574",
+          "name": "CARLSFELD",
+          "max_c": 4.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.3,
+          "min_obs_utc": "2026-12-25T07:00:00Z"
         },
         {
           "id": "10962",
           "name": "HOHENPEISS.BG",
-          "max_c": 3.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 4.2,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 1.6,
+          "min_obs_utc": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "10582",
+          "name": "ZINNWALD-G.",
+          "max_c": 3.9,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 1.9,
           "min_obs_utc": "2026-12-25T05:00:00Z"
         },
         {
           "id": "10908",
           "name": "FELDBERG/S.",
-          "max_c": 2.8,
-          "max_obs_utc": "2026-12-25T05:00:00Z",
+          "max_c": 3.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -1.2,
           "min_obs_utc": "2026-12-25T00:00:00Z"
         },
         {
-          "id": "10582",
-          "name": "ZINNWALD-G.",
-          "max_c": 2.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 1.9,
-          "min_obs_utc": "2026-12-25T05:00:00Z"
-        },
-        {
           "id": "10578",
           "name": "FICHTELBERG",
-          "max_c": 2.1,
-          "max_obs_utc": "2026-12-25T01:00:00Z",
+          "max_c": 2.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": 0.8,
           "min_obs_utc": "2026-12-25T03:00:00Z"
         },
         {
           "id": "10791",
           "name": "GR.ARBER",
-          "max_c": 0.4,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
+          "max_c": 1.4,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -0.3,
           "min_obs_utc": "2026-12-25T06:00:00Z"
         },
         {
           "id": "10961",
           "name": "ZUGSPITZE",
-          "max_c": -5.0,
-          "max_obs_utc": "2026-12-25T08:00:00Z",
+          "max_c": -3.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -8.6,
           "min_obs_utc": "2026-12-25T01:00:00Z"
         }
@@ -1638,6 +1638,62 @@
           "min_obs_utc": "2026-12-22T03:00:00Z"
         },
         {
+          "id": "10628",
+          "name": "GEISENHEIM",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.2,
+          "min_obs_utc": "2026-12-22T19:00:00Z"
+        },
+        {
+          "id": "10637",
+          "name": "FRANKFURT/M",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 2.5,
+          "min_obs_utc": "2026-12-22T20:00:00Z"
+        },
+        {
+          "id": "10400",
+          "name": "DUESSELDORF",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 5.1,
+          "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10519",
+          "name": "BONN-ROLEBER",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.2,
+          "min_obs_utc": "2026-12-22T02:00:00Z"
+        },
+        {
+          "id": "10513",
+          "name": "KOELN/BONN",
+          "max_c": 12.0,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.9,
+          "min_obs_utc": "2026-12-21T02:00:00Z"
+        },
+        {
+          "id": "10200",
+          "name": "EMDEN-FLUGPLATZ",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 0.6,
+          "min_obs_utc": "2026-12-21T03:00:00Z"
+        },
+        {
+          "id": "10210",
+          "name": "FRIESOYTHE-ALTENOYTH",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 0.0,
+          "min_obs_utc": "2026-12-21T01:00:00Z"
+        },
+        {
           "id": "10309",
           "name": "AHAUS",
           "max_c": 11.8,
@@ -1654,12 +1710,44 @@
           "min_obs_utc": "2026-12-21T09:00:00Z"
         },
         {
-          "id": "10400",
-          "name": "DUESSELDORF",
-          "max_c": 11.8,
-          "max_obs_utc": "2026-12-24T15:00:00Z",
-          "min_c": 5.1,
+          "id": "10424",
+          "name": "WERL",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 4.6,
+          "min_obs_utc": "2026-12-21T00:00:00Z"
+        },
+        {
+          "id": "10442",
+          "name": "ALFELD",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -0.4,
+          "min_obs_utc": "2026-12-22T22:00:00Z"
+        },
+        {
+          "id": "10520",
+          "name": "ANDERNACH",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 2.1,
           "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10224",
+          "name": "BREMEN",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -0.2,
+          "min_obs_utc": "2026-12-21T02:00:00Z"
+        },
+        {
+          "id": "10303",
+          "name": "LINGEN-BACCUM",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 4.4,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
           "id": "10505",
@@ -1670,132 +1758,212 @@
           "min_obs_utc": "2026-12-21T07:00:00Z"
         },
         {
-          "id": "10513",
-          "name": "KOELN/BONN",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-24T18:00:00Z",
-          "min_c": 4.9,
-          "min_obs_utc": "2026-12-21T02:00:00Z"
-        },
-        {
-          "id": "10520",
-          "name": "ANDERNACH",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 2.1,
-          "min_obs_utc": "2026-12-21T04:00:00Z"
-        },
-        {
-          "id": "10628",
-          "name": "GEISENHEIM",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-24T13:00:00Z",
-          "min_c": 4.2,
-          "min_obs_utc": "2026-12-22T19:00:00Z"
-        },
-        {
-          "id": "10303",
-          "name": "LINGEN-BACCUM",
+          "id": "10238",
+          "name": "BERGEN-HOHNE",
           "max_c": 11.5,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
-          "min_c": 4.4,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
-        },
-        {
-          "id": "10312",
-          "name": "BELM",
-          "max_c": 11.3,
-          "max_obs_utc": "2026-12-25T06:00:00Z",
-          "min_c": 3.9,
-          "min_obs_utc": "2026-12-21T06:00:00Z"
-        },
-        {
-          "id": "10424",
-          "name": "WERL",
-          "max_c": 11.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.6,
-          "min_obs_utc": "2026-12-21T00:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 0.7,
+          "min_obs_utc": "2026-12-21T03:00:00Z"
         },
         {
           "id": "10321",
           "name": "DIEPHOLZ",
-          "max_c": 11.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
           "min_c": 1.9,
           "min_obs_utc": "2026-12-21T00:00:00Z"
         },
         {
-          "id": "10200",
-          "name": "EMDEN-FLUGPLATZ",
-          "max_c": 11.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "id": "10338",
+          "name": "HANNOVER",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 0.6,
+          "min_obs_utc": "2026-12-22T21:00:00Z"
+        },
+        {
+          "id": "10126",
+          "name": "WITTMUNDHAVEN",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 1.6,
           "min_obs_utc": "2026-12-21T03:00:00Z"
         },
         {
-          "id": "10210",
-          "name": "FRIESOYTHE-ALTENOYTH",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.0,
-          "min_obs_utc": "2026-12-21T01:00:00Z"
+          "id": "10312",
+          "name": "BELM",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
+          "min_c": 3.9,
+          "min_obs_utc": "2026-12-21T06:00:00Z"
         },
         {
-          "id": "10224",
-          "name": "BREMEN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -0.2,
-          "min_obs_utc": "2026-12-21T02:00:00Z"
+          "id": "10348",
+          "name": "BRAUNSCHWG.",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -0.6,
+          "min_obs_utc": "2026-12-23T02:00:00Z"
         },
         {
-          "id": "10325",
-          "name": "BAD SALZUFLEN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.1,
-          "min_obs_utc": "2026-12-21T02:00:00Z"
+          "id": "10444",
+          "name": "GOETTINGEN",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -1.1,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
-          "id": "10519",
-          "name": "BONN-ROLEBER",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-24T16:00:00Z",
-          "min_c": 4.2,
-          "min_obs_utc": "2026-12-22T02:00:00Z"
+          "id": "10641",
+          "name": "OFFENBACH-WETTERPARK",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.3,
+          "min_obs_utc": "2026-12-21T07:00:00Z"
         },
         {
-          "id": "10410",
-          "name": "ESSEN",
-          "max_c": 10.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 3.8,
-          "min_obs_utc": "2026-12-22T05:00:00Z"
+          "id": "10139",
+          "name": "BREMERVOERDE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 1.5,
+          "min_obs_utc": "2026-12-21T05:00:00Z"
         },
         {
           "id": "10334",
           "name": "WUNSTORF",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 2.6,
           "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
+          "id": "10343",
+          "name": "CELLE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.1,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
+        },
+        {
+          "id": "10439",
+          "name": "FRITZLAR",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 2.1,
+          "min_obs_utc": "2026-12-21T03:00:00Z"
+        },
+        {
+          "id": "10454",
+          "name": "WERNIGERODE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -2.5,
+          "min_obs_utc": "2026-12-23T03:00:00Z"
+        },
+        {
+          "id": "10532",
+          "name": "GIESSEN",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 2.8,
+          "min_obs_utc": "2026-12-21T01:00:00Z"
+        },
+        {
+          "id": "10235",
+          "name": "SOLTAU",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 0.1,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
+        },
+        {
           "id": "10335",
           "name": "BUECKEBURG",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 3.3,
           "min_obs_utc": "2026-12-21T06:00:00Z"
         },
         {
-          "id": "10338",
-          "name": "HANNOVER",
+          "id": "10410",
+          "name": "ESSEN",
+          "max_c": 11.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.8,
+          "min_obs_utc": "2026-12-22T05:00:00Z"
+        },
+        {
+          "id": "10146",
+          "name": "QUICKBORN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.4,
+          "min_obs_utc": "2026-12-23T04:00:00Z"
+        },
+        {
+          "id": "10147",
+          "name": "HAMBURG-FU.",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 3.1,
+          "min_obs_utc": "2026-12-22T08:00:00Z"
+        },
+        {
+          "id": "10325",
+          "name": "BAD SALZUFLEN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.1,
+          "min_obs_utc": "2026-12-21T02:00:00Z"
+        },
+        {
+          "id": "10430",
+          "name": "BAD LIPPSPRINGE",
+          "max_c": 11.0,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 2.7,
+          "min_obs_utc": "2026-12-21T06:00:00Z"
+        },
+        {
+          "id": "10441",
+          "name": "SCHAUENBURG-ELGERSH.",
+          "max_c": 11.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.9,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
+        },
+        {
+          "id": "10246",
+          "name": "FASSBERG",
+          "max_c": 10.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -1.2,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
+        },
+        {
+          "id": "10805",
+          "name": "LAHR",
+          "max_c": 10.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 1.6,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
+        },
+        {
+          "id": "10249",
+          "name": "BOIZENBURG",
           "max_c": 10.7,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.6,
-          "min_obs_utc": "2026-12-22T21:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.7,
+          "min_obs_utc": "2026-12-23T08:00:00Z"
+        },
+        {
+          "id": "10433",
+          "name": "LUEDGE",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 1.9,
+          "min_obs_utc": "2026-12-22T17:00:00Z"
         },
         {
           "id": "10460",
@@ -1806,12 +1974,12 @@
           "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
-          "id": "10430",
-          "name": "BAD LIPPSPRINGE",
-          "max_c": 10.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.7,
-          "min_obs_utc": "2026-12-21T06:00:00Z"
+          "id": "10729",
+          "name": "MANNHEIM",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.5,
+          "min_obs_utc": "2026-12-22T21:00:00Z"
         },
         {
           "id": "10803",
@@ -1822,28 +1990,12 @@
           "min_obs_utc": "2026-12-22T06:00:00Z"
         },
         {
-          "id": "10126",
-          "name": "WITTMUNDHAVEN",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 1.6,
-          "min_obs_utc": "2026-12-21T03:00:00Z"
-        },
-        {
-          "id": "10433",
-          "name": "LUEDGE",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 1.9,
-          "min_obs_utc": "2026-12-22T17:00:00Z"
-        },
-        {
-          "id": "10637",
-          "name": "FRANKFURT/M",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 2.5,
-          "min_obs_utc": "2026-12-22T20:00:00Z"
+          "id": "10542",
+          "name": "BAD HERSFELD",
+          "max_c": 10.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 1.1,
+          "min_obs_utc": "2026-12-22T06:00:00Z"
         },
         {
           "id": "10963",
@@ -1854,12 +2006,20 @@
           "min_obs_utc": "2026-12-22T20:00:00Z"
         },
         {
-          "id": "10441",
-          "name": "SCHAUENBURG-ELGERSH.",
+          "id": "10131",
+          "name": "CUXHAVEN",
           "max_c": 10.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.9,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.6,
+          "min_obs_utc": "2026-12-22T19:00:00Z"
+        },
+        {
+          "id": "10142",
+          "name": "ITZEHOE",
+          "max_c": 10.3,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 4.0,
+          "min_obs_utc": "2026-12-22T21:00:00Z"
         },
         {
           "id": "10471",
@@ -1870,20 +2030,44 @@
           "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
-          "id": "10729",
-          "name": "MANNHEIM",
-          "max_c": 10.3,
-          "max_obs_utc": "2026-12-24T10:00:00Z",
-          "min_c": 0.5,
-          "min_obs_utc": "2026-12-22T21:00:00Z"
-        },
-        {
           "id": "10015",
           "name": "HELGOLAND",
           "max_c": 10.2,
           "max_obs_utc": "2026-12-24T01:00:00Z",
           "min_c": 5.9,
           "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10033",
+          "name": "FLENSBURG",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 3.4,
+          "min_obs_utc": "2026-12-23T03:00:00Z"
+        },
+        {
+          "id": "10129",
+          "name": "BREMERHAVEN",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 2.3,
+          "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10418",
+          "name": "LUEDENSCHEID",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": 4.3,
+          "min_obs_utc": "2026-12-22T04:00:00Z"
+        },
+        {
+          "id": "10449",
+          "name": "LEINEFELDE",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.0,
+          "min_obs_utc": "2026-12-22T20:00:00Z"
         },
         {
           "id": "10469",
@@ -1894,12 +2078,20 @@
           "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
-          "id": "10129",
-          "name": "BREMERHAVEN",
+          "id": "10042",
+          "name": "OLPENITZ",
           "max_c": 10.1,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": 2.3,
-          "min_obs_utc": "2026-12-21T04:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.8,
+          "min_obs_utc": "2026-12-23T03:00:00Z"
+        },
+        {
+          "id": "10046",
+          "name": "KIEL-H.",
+          "max_c": 10.1,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 3.4,
+          "min_obs_utc": "2026-12-23T02:00:00Z"
         },
         {
           "id": "10361",
@@ -1910,36 +2102,36 @@
           "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
-          "id": "10442",
-          "name": "ALFELD",
-          "max_c": 10.1,
-          "max_obs_utc": "2026-12-24T06:00:00Z",
+          "id": "10113",
+          "name": "NORDERNEY",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 5.0,
+          "min_obs_utc": "2026-12-21T11:00:00Z"
+        },
+        {
+          "id": "10136",
+          "name": "NORDHOLZ",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.5,
+          "min_obs_utc": "2026-12-22T19:00:00Z"
+        },
+        {
+          "id": "10150",
+          "name": "DOERNICK",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.3,
+          "min_obs_utc": "2026-12-23T04:00:00Z"
+        },
+        {
+          "id": "10253",
+          "name": "LUECHOW",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -0.4,
-          "min_obs_utc": "2026-12-22T22:00:00Z"
-        },
-        {
-          "id": "10348",
-          "name": "BRAUNSCHWG.",
-          "max_c": 10.0,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": -0.6,
-          "min_obs_utc": "2026-12-23T02:00:00Z"
-        },
-        {
-          "id": "10439",
-          "name": "FRITZLAR",
-          "max_c": 10.0,
-          "max_obs_utc": "2026-12-24T09:00:00Z",
-          "min_c": 2.1,
-          "min_obs_utc": "2026-12-21T03:00:00Z"
-        },
-        {
-          "id": "10444",
-          "name": "GOETTINGEN",
-          "max_c": 10.0,
-          "max_obs_utc": "2026-12-24T07:00:00Z",
-          "min_c": -1.1,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
+          "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
           "id": "10565",
@@ -1950,12 +2142,36 @@
           "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
-          "id": "10139",
-          "name": "BREMERVOERDE",
+          "id": "10655",
+          "name": "WUERZBURG",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.6,
+          "min_obs_utc": "2026-12-21T07:00:00Z"
+        },
+        {
+          "id": "10022",
+          "name": "LECK",
           "max_c": 9.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 1.5,
-          "min_obs_utc": "2026-12-21T05:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.6,
+          "min_obs_utc": "2026-12-21T08:00:00Z"
+        },
+        {
+          "id": "10037",
+          "name": "SCHLESWIG-JAGEL",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.4,
+          "min_obs_utc": "2026-12-23T00:00:00Z"
+        },
+        {
+          "id": "10038",
+          "name": "HOHN",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.5,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
           "id": "10152",
@@ -1966,28 +2182,28 @@
           "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
-          "id": "10343",
-          "name": "CELLE",
+          "id": "10609",
+          "name": "TRIER",
           "max_c": 9.9,
-          "max_obs_utc": "2026-12-24T04:00:00Z",
-          "min_c": 0.1,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 4.0,
+          "min_obs_utc": "2026-12-21T06:00:00Z"
         },
         {
-          "id": "10641",
-          "name": "OFFENBACH-WETTERPARK",
+          "id": "10658",
+          "name": "KISSINGEN",
           "max_c": 9.9,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 2.3,
-          "min_obs_utc": "2026-12-21T07:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 2.8,
+          "min_obs_utc": "2026-12-23T06:00:00Z"
         },
         {
-          "id": "10454",
-          "name": "WERNIGERODE",
+          "id": "10356",
+          "name": "UMMENDORF",
           "max_c": 9.8,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": -2.5,
-          "min_obs_utc": "2026-12-23T03:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -1.3,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
         },
         {
           "id": "10506",
@@ -1998,12 +2214,44 @@
           "min_obs_utc": "2026-12-21T03:00:00Z"
         },
         {
-          "id": "10146",
-          "name": "QUICKBORN",
+          "id": "10537",
+          "name": "NEU-ULRICHSTEIN",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 1.2,
+          "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10540",
+          "name": "EISENACH",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 2.1,
+          "min_obs_utc": "2026-12-21T08:00:00Z"
+        },
+        {
+          "id": "10554",
+          "name": "ERFURT",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.0,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
+        },
+        {
+          "id": "10035",
+          "name": "SCHLESWIG",
           "max_c": 9.7,
-          "max_obs_utc": "2026-12-24T02:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-23T04:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.3,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
+        },
+        {
+          "id": "10458",
+          "name": "HARZGERODE",
+          "max_c": 9.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -1.8,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
           "id": "10731",
@@ -2012,22 +2260,6 @@
           "max_obs_utc": "2026-12-24T14:00:00Z",
           "min_c": -0.8,
           "min_obs_utc": "2026-12-22T07:00:00Z"
-        },
-        {
-          "id": "10147",
-          "name": "HAMBURG-FU.",
-          "max_c": 9.6,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 3.1,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
-        },
-        {
-          "id": "10253",
-          "name": "LUECHOW",
-          "max_c": 9.6,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": -0.4,
-          "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
           "id": "10359",
@@ -2046,20 +2278,28 @@
           "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
-          "id": "10532",
-          "name": "GIESSEN",
-          "max_c": 9.6,
-          "max_obs_utc": "2026-12-24T19:00:00Z",
-          "min_c": 2.8,
-          "min_obs_utc": "2026-12-21T01:00:00Z"
-        },
-        {
           "id": "10613",
           "name": "BUECHEL",
           "max_c": 9.6,
           "max_obs_utc": "2026-12-24T14:00:00Z",
           "min_c": 3.2,
           "min_obs_utc": "2026-12-21T06:00:00Z"
+        },
+        {
+          "id": "10618",
+          "name": "IDAR-OBERSTEIN",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.0,
+          "min_obs_utc": "2026-12-21T04:00:00Z"
+        },
+        {
+          "id": "10675",
+          "name": "BAMBERG",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.8,
+          "min_obs_utc": "2026-12-21T05:00:00Z"
         },
         {
           "id": "10739",
@@ -2070,20 +2310,12 @@
           "min_obs_utc": "2026-12-22T21:00:00Z"
         },
         {
-          "id": "10142",
-          "name": "ITZEHOE",
+          "id": "10020",
+          "name": "LIST/SYLT",
           "max_c": 9.5,
-          "max_obs_utc": "2026-12-24T04:00:00Z",
-          "min_c": 4.0,
-          "min_obs_utc": "2026-12-22T21:00:00Z"
-        },
-        {
-          "id": "10235",
-          "name": "SOLTAU",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": 0.1,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 3.2,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
         },
         {
           "id": "10261",
@@ -2094,20 +2326,20 @@
           "min_obs_utc": "2026-12-23T07:00:00Z"
         },
         {
+          "id": "10452",
+          "name": "BRAUNLAGE",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -0.2,
+          "min_obs_utc": "2026-12-22T21:00:00Z"
+        },
+        {
           "id": "10567",
           "name": "GERA",
           "max_c": 9.5,
           "max_obs_utc": "2026-12-24T12:00:00Z",
           "min_c": -0.3,
           "min_obs_utc": "2026-12-22T22:00:00Z"
-        },
-        {
-          "id": "10609",
-          "name": "TRIER",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": 4.0,
-          "min_obs_utc": "2026-12-21T06:00:00Z"
         },
         {
           "id": "10736",
@@ -2118,76 +2350,12 @@
           "min_obs_utc": "2026-12-22T05:00:00Z"
         },
         {
-          "id": "10805",
-          "name": "LAHR",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 1.6,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
-        },
-        {
-          "id": "10022",
-          "name": "LECK",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T00:00:00Z",
-          "min_c": 3.6,
-          "min_obs_utc": "2026-12-21T08:00:00Z"
-        },
-        {
-          "id": "10038",
-          "name": "HOHN",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T01:00:00Z",
-          "min_c": 3.5,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
-        },
-        {
-          "id": "10046",
-          "name": "KIEL-H.",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T02:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-23T02:00:00Z"
-        },
-        {
-          "id": "10131",
-          "name": "CUXHAVEN",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.6,
-          "min_obs_utc": "2026-12-22T19:00:00Z"
-        },
-        {
-          "id": "10418",
-          "name": "LUEDENSCHEID",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 4.3,
-          "min_obs_utc": "2026-12-22T04:00:00Z"
-        },
-        {
           "id": "10474",
           "name": "WITTENBERG",
           "max_c": 9.4,
           "max_obs_utc": "2026-12-24T13:00:00Z",
           "min_c": -2.0,
           "min_obs_utc": "2026-12-23T08:00:00Z"
-        },
-        {
-          "id": "10658",
-          "name": "KISSINGEN",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 2.8,
-          "min_obs_utc": "2026-12-23T06:00:00Z"
-        },
-        {
-          "id": "10042",
-          "name": "OLPENITZ",
-          "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 3.8,
-          "min_obs_utc": "2026-12-23T03:00:00Z"
         },
         {
           "id": "10124",
@@ -2198,20 +2366,12 @@
           "min_obs_utc": "2026-12-21T14:00:00Z"
         },
         {
-          "id": "10238",
-          "name": "BERGEN-HOHNE",
+          "id": "10161",
+          "name": "BOLTENHAGEN",
           "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": 0.7,
-          "min_obs_utc": "2026-12-21T03:00:00Z"
-        },
-        {
-          "id": "10246",
-          "name": "FASSBERG",
-          "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T04:00:00Z",
-          "min_c": -1.2,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 2.9,
+          "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
           "id": "10480",
@@ -2222,20 +2382,12 @@
           "min_obs_utc": "2026-12-23T02:00:00Z"
         },
         {
-          "id": "10540",
-          "name": "EISENACH",
+          "id": "10548",
+          "name": "MEININGEN",
           "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T09:00:00Z",
-          "min_c": 2.1,
-          "min_obs_utc": "2026-12-21T08:00:00Z"
-        },
-        {
-          "id": "10542",
-          "name": "BAD HERSFELD",
-          "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": 1.1,
-          "min_obs_utc": "2026-12-22T06:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.6,
+          "min_obs_utc": "2026-12-23T10:00:00Z"
         },
         {
           "id": "10156",
@@ -2286,36 +2438,12 @@
           "min_obs_utc": "2026-12-23T06:00:00Z"
         },
         {
-          "id": "10037",
-          "name": "SCHLESWIG-JAGEL",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-24T01:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-23T00:00:00Z"
-        },
-        {
-          "id": "10113",
-          "name": "NORDERNEY",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-23T22:00:00Z",
-          "min_c": 5.0,
-          "min_obs_utc": "2026-12-21T11:00:00Z"
-        },
-        {
-          "id": "10150",
-          "name": "DOERNICK",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": 3.3,
-          "min_obs_utc": "2026-12-23T04:00:00Z"
-        },
-        {
-          "id": "10249",
-          "name": "BOIZENBURG",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-24T13:00:00Z",
-          "min_c": 1.7,
-          "min_obs_utc": "2026-12-23T08:00:00Z"
+          "id": "10929",
+          "name": "KONSTANZ",
+          "max_c": 9.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -0.5,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
           "id": "10267",
@@ -2350,60 +2478,44 @@
           "min_obs_utc": "2026-12-23T08:00:00Z"
         },
         {
-          "id": "10537",
-          "name": "NEU-ULRICHSTEIN",
+          "id": "10646",
+          "name": "NEUHUETTEN/SPESSART",
           "max_c": 9.1,
-          "max_obs_utc": "2026-12-24T18:00:00Z",
-          "min_c": 1.2,
-          "min_obs_utc": "2026-12-21T04:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 2.1,
+          "min_obs_utc": "2026-12-22T00:00:00Z"
         },
         {
-          "id": "10020",
-          "name": "LIST/SYLT",
+          "id": "10738",
+          "name": "STUTTGART-ECHT.",
+          "max_c": 9.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.3,
+          "min_obs_utc": "2026-12-22T05:00:00Z"
+        },
+        {
+          "id": "10526",
+          "name": "B.MARIENBG.",
           "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
-          "min_c": 3.2,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.2,
+          "min_obs_utc": "2026-12-22T18:00:00Z"
         },
         {
-          "id": "10136",
-          "name": "NORDHOLZ",
+          "id": "10708",
+          "name": "SAARBRUECKEN",
           "max_c": 9.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.5,
-          "min_obs_utc": "2026-12-22T19:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.0,
+          "min_obs_utc": "2026-12-22T05:00:00Z"
         },
         {
-          "id": "10655",
-          "name": "WUERZBURG",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 1.6,
-          "min_obs_utc": "2026-12-21T07:00:00Z"
-        },
-        {
-          "id": "10675",
-          "name": "BAMBERG",
-          "max_c": 9.0,
-          "max_obs_utc": "2026-12-24T16:00:00Z",
-          "min_c": -0.8,
-          "min_obs_utc": "2026-12-21T05:00:00Z"
-        },
-        {
-          "id": "10161",
-          "name": "BOLTENHAGEN",
+          "id": "10130",
+          "name": "ELPERSBUETTEL",
           "max_c": 8.9,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": 2.9,
-          "min_obs_utc": "2026-12-23T05:00:00Z"
-        },
-        {
-          "id": "10356",
-          "name": "UMMENDORF",
-          "max_c": 8.9,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": -1.3,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.3,
+          "min_obs_utc": "2026-12-22T22:00:00Z"
         },
         {
           "id": "10396",
@@ -2422,20 +2534,28 @@
           "min_obs_utc": "2026-12-21T20:00:00Z"
         },
         {
+          "id": "10671",
+          "name": "LAUTERTAL-OBERLAUTER",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 1.1,
+          "min_obs_utc": "2026-12-23T00:00:00Z"
+        },
+        {
+          "id": "10763",
+          "name": "NUERNBERG",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 0.0,
+          "min_obs_utc": "2026-12-21T08:00:00Z"
+        },
+        {
           "id": "10028",
           "name": "ST. PETER ORDING",
           "max_c": 8.8,
           "max_obs_utc": "2026-12-24T00:00:00Z",
           "min_c": 3.3,
           "min_obs_utc": "2026-12-22T20:00:00Z"
-        },
-        {
-          "id": "10130",
-          "name": "ELPERSBUETTEL",
-          "max_c": 8.8,
-          "max_obs_utc": "2026-12-25T06:00:00Z",
-          "min_c": 3.3,
-          "min_obs_utc": "2026-12-22T22:00:00Z"
         },
         {
           "id": "10170",
@@ -2446,20 +2566,52 @@
           "min_obs_utc": "2026-12-23T11:00:00Z"
         },
         {
-          "id": "10458",
-          "name": "HARZGERODE",
+          "id": "10564",
+          "name": "SCHLEIZ",
           "max_c": 8.8,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": -1.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.6,
+          "min_obs_utc": "2026-12-22T22:00:00Z"
+        },
+        {
+          "id": "10569",
+          "name": "PLAUEN",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.3,
           "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
-          "id": "10035",
-          "name": "SCHLESWIG",
+          "id": "10704",
+          "name": "BERUS",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.5,
+          "min_obs_utc": "2026-12-22T08:00:00Z"
+        },
+        {
+          "id": "10055",
+          "name": "WESTERMARKELSDORF",
           "max_c": 8.7,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 3.3,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 3.5,
+          "min_obs_utc": "2026-12-23T05:00:00Z"
+        },
+        {
+          "id": "10733",
+          "name": "WAIBSTADT",
+          "max_c": 8.7,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 0.8,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
+        },
+        {
+          "id": "10742",
+          "name": "OEHRINGEN",
+          "max_c": 8.7,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 1.1,
+          "min_obs_utc": "2026-12-22T08:00:00Z"
         },
         {
           "id": "10264",
@@ -2470,36 +2622,12 @@
           "min_obs_utc": "2026-12-23T08:00:00Z"
         },
         {
-          "id": "10449",
-          "name": "LEINEFELDE",
+          "id": "10776",
+          "name": "REGENSBURG",
           "max_c": 8.6,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.0,
-          "min_obs_utc": "2026-12-22T20:00:00Z"
-        },
-        {
-          "id": "10554",
-          "name": "ERFURT",
-          "max_c": 8.6,
-          "max_obs_utc": "2026-12-24T10:00:00Z",
-          "min_c": -2.0,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
-        },
-        {
-          "id": "10618",
-          "name": "IDAR-OBERSTEIN",
-          "max_c": 8.6,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 3.0,
-          "min_obs_utc": "2026-12-21T04:00:00Z"
-        },
-        {
-          "id": "10033",
-          "name": "FLENSBURG",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-24T01:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-23T03:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": 1.2,
+          "min_obs_utc": "2026-12-23T06:00:00Z"
         },
         {
           "id": "10168",
@@ -2518,28 +2646,12 @@
           "min_obs_utc": "2026-12-23T09:00:00Z"
         },
         {
-          "id": "10526",
-          "name": "B.MARIENBG.",
+          "id": "10615",
+          "name": "DEUSELBACH",
           "max_c": 8.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.2,
-          "min_obs_utc": "2026-12-22T18:00:00Z"
-        },
-        {
-          "id": "10548",
-          "name": "MEININGEN",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": 1.6,
-          "min_obs_utc": "2026-12-23T10:00:00Z"
-        },
-        {
-          "id": "10738",
-          "name": "STUTTGART-ECHT.",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-24T21:00:00Z",
-          "min_c": -2.3,
-          "min_obs_utc": "2026-12-22T05:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 3.4,
+          "min_obs_utc": "2026-12-22T08:00:00Z"
         },
         {
           "id": "10180",
@@ -2556,6 +2668,30 @@
           "max_obs_utc": "2026-12-24T12:00:00Z",
           "min_c": -1.2,
           "min_obs_utc": "2026-12-23T07:00:00Z"
+        },
+        {
+          "id": "10706",
+          "name": "THOLEY",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 3.0,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
+        },
+        {
+          "id": "10761",
+          "name": "WEISSENBURG-EMETZH.",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.6,
+          "min_obs_utc": "2026-12-23T01:00:00Z"
+        },
+        {
+          "id": "10837",
+          "name": "LAUPHEIM",
+          "max_c": 8.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -2.0,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
           "id": "10172",
@@ -2582,20 +2718,20 @@
           "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
-          "id": "10763",
-          "name": "NUERNBERG",
+          "id": "10616",
+          "name": "HAHN",
           "max_c": 8.3,
-          "max_obs_utc": "2026-12-24T16:00:00Z",
-          "min_c": 0.0,
-          "min_obs_utc": "2026-12-21T08:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": 2.9,
+          "min_obs_utc": "2026-12-22T08:00:00Z"
         },
         {
-          "id": "10929",
-          "name": "KONSTANZ",
+          "id": "10771",
+          "name": "KUEMMERSBRUCK",
           "max_c": 8.3,
-          "max_obs_utc": "2026-12-24T18:00:00Z",
-          "min_c": -0.5,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.0,
+          "min_obs_utc": "2026-12-21T04:00:00Z"
         },
         {
           "id": "10393",
@@ -2606,12 +2742,36 @@
           "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
-          "id": "10742",
-          "name": "OEHRINGEN",
+          "id": "10648",
+          "name": "MICHELSTADT-V.",
           "max_c": 8.2,
-          "max_obs_utc": "2026-12-22T13:00:00Z",
-          "min_c": 1.1,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": 1.6,
+          "min_obs_utc": "2026-12-22T10:00:00Z"
+        },
+        {
+          "id": "10765",
+          "name": "ROTH",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.1,
+          "min_obs_utc": "2026-12-22T04:00:00Z"
+        },
+        {
+          "id": "10840",
+          "name": "ULM-MAEHRINGEN",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -0.7,
           "min_obs_utc": "2026-12-22T08:00:00Z"
+        },
+        {
+          "id": "10853",
+          "name": "NEUBURG/DONAU",
+          "max_c": 8.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -0.8,
+          "min_obs_utc": "2026-12-22T02:00:00Z"
         },
         {
           "id": "10281",
@@ -2622,20 +2782,20 @@
           "min_obs_utc": "2026-12-23T10:00:00Z"
         },
         {
-          "id": "10646",
-          "name": "NEUHUETTEN/SPESSART",
+          "id": "10788",
+          "name": "STRAUBING",
           "max_c": 8.1,
-          "max_obs_utc": "2026-12-24T17:00:00Z",
-          "min_c": 2.1,
-          "min_obs_utc": "2026-12-22T00:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.1,
+          "min_obs_utc": "2026-12-23T07:00:00Z"
         },
         {
-          "id": "10671",
-          "name": "LAUTERTAL-OBERLAUTER",
+          "id": "10860",
+          "name": "INGOLSTADT",
           "max_c": 8.1,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": 1.1,
-          "min_obs_utc": "2026-12-23T00:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -1.1,
+          "min_obs_utc": "2026-12-21T01:00:00Z"
         },
         {
           "id": "10193",
@@ -2646,14 +2806,6 @@
           "min_obs_utc": "2026-12-23T12:00:00Z"
         },
         {
-          "id": "10569",
-          "name": "PLAUEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": -2.3,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
-        },
-        {
           "id": "10577",
           "name": "CHEMNITZ",
           "max_c": 8.0,
@@ -2662,28 +2814,12 @@
           "min_obs_utc": "2026-12-23T01:00:00Z"
         },
         {
-          "id": "10615",
-          "name": "DEUSELBACH",
+          "id": "10688",
+          "name": "WEIDEN",
           "max_c": 8.0,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": 3.4,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
-        },
-        {
-          "id": "10616",
-          "name": "HAHN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 2.9,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
-        },
-        {
-          "id": "10708",
-          "name": "SAARBRUECKEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.0,
-          "min_obs_utc": "2026-12-22T05:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.3,
+          "min_obs_utc": "2026-12-22T22:00:00Z"
         },
         {
           "id": "10865",
@@ -2718,20 +2854,44 @@
           "min_obs_utc": "2026-12-23T03:00:00Z"
         },
         {
-          "id": "10733",
-          "name": "WAIBSTADT",
+          "id": "10872",
+          "name": "GOTTFRIEDING",
           "max_c": 7.9,
-          "max_obs_utc": "2026-12-24T18:00:00Z",
-          "min_c": 0.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.9,
+          "min_obs_utc": "2026-12-21T00:00:00Z"
+        },
+        {
+          "id": "10686",
+          "name": "WUNSIEDEL-SCHOENBRUN",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.4,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
+        },
+        {
+          "id": "10850",
+          "name": "HARBURG",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -0.4,
+          "min_obs_utc": "2026-12-23T04:00:00Z"
+        },
+        {
+          "id": "10852",
+          "name": "AUGSBURG",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": -2.5,
           "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
-          "id": "10704",
-          "name": "BERUS",
+          "id": "10875",
+          "name": "MUEHLDORF",
           "max_c": 7.8,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 2.5,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.5,
+          "min_obs_utc": "2026-12-21T01:00:00Z"
         },
         {
           "id": "10184",
@@ -2750,12 +2910,12 @@
           "min_obs_utc": "2026-12-23T09:00:00Z"
         },
         {
-          "id": "10837",
-          "name": "LAUPHEIM",
+          "id": "10685",
+          "name": "HOF",
           "max_c": 7.7,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": -2.0,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 1.3,
+          "min_obs_utc": "2026-12-23T08:00:00Z"
         },
         {
           "id": "10856",
@@ -2766,52 +2926,44 @@
           "min_obs_utc": "2026-12-22T04:00:00Z"
         },
         {
-          "id": "10872",
-          "name": "GOTTFRIEDING",
+          "id": "10870",
+          "name": "MUENCHEN-FL.",
           "max_c": 7.7,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": 0.9,
-          "min_obs_utc": "2026-12-21T00:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -1.1,
+          "min_obs_utc": "2026-12-21T03:00:00Z"
         },
         {
-          "id": "10761",
-          "name": "WEISSENBURG-EMETZH.",
+          "id": "10743",
+          "name": "NIEDERSTETTEN",
           "max_c": 7.6,
-          "max_obs_utc": "2026-12-24T15:00:00Z",
-          "min_c": 0.6,
-          "min_obs_utc": "2026-12-23T01:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.5,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
         },
         {
-          "id": "10771",
-          "name": "KUEMMERSBRUCK",
+          "id": "10747",
+          "name": "KAISERSBACH-CRONHUET",
           "max_c": 7.6,
-          "max_obs_utc": "2026-12-24T13:00:00Z",
-          "min_c": 1.0,
-          "min_obs_utc": "2026-12-21T04:00:00Z"
-        },
-        {
-          "id": "10840",
-          "name": "ULM-MAEHRINGEN",
-          "max_c": 7.6,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": -0.7,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
-        },
-        {
-          "id": "10852",
-          "name": "AUGSBURG",
-          "max_c": 7.6,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": -2.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -1.3,
           "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
-          "id": "10055",
-          "name": "WESTERMARKELSDORF",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": 3.5,
-          "min_obs_utc": "2026-12-23T05:00:00Z"
+          "id": "10756",
+          "name": "FEUCHTWANGEN",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -3.0,
+          "min_obs_utc": "2026-12-21T07:00:00Z"
+        },
+        {
+          "id": "10863",
+          "name": "WEIHENSTEPHAN",
+          "max_c": 7.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -1.3,
+          "min_obs_utc": "2026-12-22T05:00:00Z"
         },
         {
           "id": "10282",
@@ -2820,46 +2972,6 @@
           "max_obs_utc": "2026-12-24T14:00:00Z",
           "min_c": 0.2,
           "min_obs_utc": "2026-12-23T09:00:00Z"
-        },
-        {
-          "id": "10706",
-          "name": "THOLEY",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T10:00:00Z",
-          "min_c": 3.0,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
-        },
-        {
-          "id": "10765",
-          "name": "ROTH",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T14:00:00Z",
-          "min_c": 0.1,
-          "min_obs_utc": "2026-12-22T04:00:00Z"
-        },
-        {
-          "id": "10776",
-          "name": "REGENSBURG",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T13:00:00Z",
-          "min_c": 1.2,
-          "min_obs_utc": "2026-12-23T06:00:00Z"
-        },
-        {
-          "id": "10788",
-          "name": "STRAUBING",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": 1.1,
-          "min_obs_utc": "2026-12-23T07:00:00Z"
-        },
-        {
-          "id": "10870",
-          "name": "MUENCHEN-FL.",
-          "max_c": 7.5,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": -1.1,
-          "min_obs_utc": "2026-12-21T03:00:00Z"
         },
         {
           "id": "10982",
@@ -2878,6 +2990,14 @@
           "min_obs_utc": "2026-12-23T12:00:00Z"
         },
         {
+          "id": "10427",
+          "name": "K.ASTEN",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.5,
+          "min_obs_utc": "2026-12-22T19:00:00Z"
+        },
+        {
           "id": "10579",
           "name": "MARIENBERG",
           "max_c": 7.3,
@@ -2886,28 +3006,12 @@
           "min_obs_utc": "2026-12-22T19:00:00Z"
         },
         {
-          "id": "10648",
-          "name": "MICHELSTADT-V.",
+          "id": "10724",
+          "name": "WEINBIET",
           "max_c": 7.3,
-          "max_obs_utc": "2026-12-24T17:00:00Z",
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": 1.6,
-          "min_obs_utc": "2026-12-22T10:00:00Z"
-        },
-        {
-          "id": "10875",
-          "name": "MUEHLDORF",
-          "max_c": 7.3,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": -0.5,
-          "min_obs_utc": "2026-12-21T01:00:00Z"
-        },
-        {
-          "id": "10564",
-          "name": "SCHLEIZ",
-          "max_c": 7.2,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": 0.6,
-          "min_obs_utc": "2026-12-22T22:00:00Z"
+          "min_obs_utc": "2026-12-22T08:00:00Z"
         },
         {
           "id": "10946",
@@ -2926,28 +3030,12 @@
           "min_obs_utc": "2026-12-23T01:00:00Z"
         },
         {
-          "id": "10685",
-          "name": "HOF",
+          "id": "10777",
+          "name": "GELBELSEE",
           "max_c": 7.1,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": 1.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.3,
           "min_obs_utc": "2026-12-23T08:00:00Z"
-        },
-        {
-          "id": "10686",
-          "name": "WUNSIEDEL-SCHOENBRUN",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": 0.4,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
-        },
-        {
-          "id": "10688",
-          "name": "WEIDEN",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": 1.3,
-          "min_obs_utc": "2026-12-22T22:00:00Z"
         },
         {
           "id": "10796",
@@ -2958,14 +3046,6 @@
           "min_obs_utc": "2026-12-21T08:00:00Z"
         },
         {
-          "id": "10452",
-          "name": "BRAUNLAGE",
-          "max_c": 7.0,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -0.2,
-          "min_obs_utc": "2026-12-22T21:00:00Z"
-        },
-        {
           "id": "10091",
           "name": "ARKONA",
           "max_c": 6.9,
@@ -2974,36 +3054,28 @@
           "min_obs_utc": "2026-12-23T15:00:00Z"
         },
         {
-          "id": "10427",
-          "name": "K.ASTEN",
+          "id": "10534",
+          "name": "HOHERODSKOPF (VOGELS",
           "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": 0.5,
-          "min_obs_utc": "2026-12-22T19:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.3,
+          "min_obs_utc": "2026-12-23T00:00:00Z"
         },
         {
-          "id": "10850",
-          "name": "HARBURG",
+          "id": "10635",
+          "name": "KL.FELDBG./TS.",
           "max_c": 6.9,
-          "max_obs_utc": "2026-12-24T11:00:00Z",
-          "min_c": -0.4,
-          "min_obs_utc": "2026-12-23T04:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.1,
+          "min_obs_utc": "2026-12-22T17:00:00Z"
         },
         {
-          "id": "10860",
-          "name": "INGOLSTADT",
-          "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T02:00:00Z",
-          "min_c": -1.1,
-          "min_obs_utc": "2026-12-21T01:00:00Z"
-        },
-        {
-          "id": "10863",
-          "name": "WEIHENSTEPHAN",
-          "max_c": 6.9,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": -1.3,
-          "min_obs_utc": "2026-12-22T05:00:00Z"
+          "id": "10557",
+          "name": "NEUHAUS A.R.",
+          "max_c": 6.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.7,
+          "min_obs_utc": "2026-12-23T08:00:00Z"
         },
         {
           "id": "10582",
@@ -3014,14 +3086,6 @@
           "min_obs_utc": "2026-12-21T23:00:00Z"
         },
         {
-          "id": "10756",
-          "name": "FEUCHTWANGEN",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-24T10:00:00Z",
-          "min_c": -3.0,
-          "min_obs_utc": "2026-12-21T07:00:00Z"
-        },
-        {
           "id": "10782",
           "name": "WALDMUENCHEN",
           "max_c": 6.8,
@@ -3030,20 +3094,12 @@
           "min_obs_utc": "2026-12-22T08:00:00Z"
         },
         {
-          "id": "10853",
-          "name": "NEUBURG/DONAU",
-          "max_c": 6.8,
-          "max_obs_utc": "2026-12-24T15:00:00Z",
-          "min_c": -0.8,
-          "min_obs_utc": "2026-12-22T02:00:00Z"
-        },
-        {
-          "id": "10747",
-          "name": "KAISERSBACH-CRONHUET",
+          "id": "10895",
+          "name": "FUERSTENZELL",
           "max_c": 6.7,
-          "max_obs_utc": "2026-12-24T17:00:00Z",
-          "min_c": -1.3,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": 0.9,
+          "min_obs_utc": "2026-12-23T09:00:00Z"
         },
         {
           "id": "10954",
@@ -3054,20 +3110,20 @@
           "min_obs_utc": "2026-12-22T04:00:00Z"
         },
         {
-          "id": "10743",
-          "name": "NIEDERSTETTEN",
-          "max_c": 6.6,
-          "max_obs_utc": "2026-12-24T17:00:00Z",
-          "min_c": 0.5,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
+          "id": "10552",
+          "name": "SCHMUECKE",
+          "max_c": 6.5,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -1.2,
+          "min_obs_utc": "2026-12-23T06:00:00Z"
         },
         {
-          "id": "10895",
-          "name": "FUERSTENZELL",
-          "max_c": 6.4,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": 0.9,
-          "min_obs_utc": "2026-12-23T09:00:00Z"
+          "id": "10945",
+          "name": "LEUTKIRCH-HERLAZHFN.",
+          "max_c": 6.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -5.5,
+          "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
           "id": "10097",
@@ -3078,52 +3134,44 @@
           "min_obs_utc": "2026-12-23T12:00:00Z"
         },
         {
-          "id": "10534",
-          "name": "HOHERODSKOPF (VOGELS",
-          "max_c": 6.3,
-          "max_obs_utc": "2026-12-24T19:00:00Z",
-          "min_c": 0.3,
-          "min_obs_utc": "2026-12-23T00:00:00Z"
-        },
-        {
-          "id": "10724",
-          "name": "WEINBIET",
-          "max_c": 6.3,
-          "max_obs_utc": "2026-12-24T10:00:00Z",
-          "min_c": 1.6,
-          "min_obs_utc": "2026-12-22T08:00:00Z"
-        },
-        {
-          "id": "10777",
-          "name": "GELBELSEE",
+          "id": "10544",
+          "name": "WASSERKUPPE",
           "max_c": 6.2,
-          "max_obs_utc": "2026-12-24T15:00:00Z",
-          "min_c": -0.3,
-          "min_obs_utc": "2026-12-23T08:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.7,
+          "min_obs_utc": "2026-12-22T17:00:00Z"
         },
         {
-          "id": "10945",
-          "name": "LEUTKIRCH-HERLAZHFN.",
-          "max_c": 6.1,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": -5.5,
-          "min_obs_utc": "2026-12-22T07:00:00Z"
+          "id": "10815",
+          "name": "FREUDENST.",
+          "max_c": 6.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -0.6,
+          "min_obs_utc": "2026-12-22T05:00:00Z"
         },
         {
           "id": "10948",
           "name": "OBERSTDORF",
-          "max_c": 6.1,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
+          "max_c": 6.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
           "min_c": -5.2,
           "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
-          "id": "10635",
-          "name": "KL.FELDBG./TS.",
-          "max_c": 6.0,
-          "max_obs_utc": "2026-12-24T16:00:00Z",
-          "min_c": 0.1,
-          "min_obs_utc": "2026-12-22T17:00:00Z"
+          "id": "10836",
+          "name": "STOETTEN",
+          "max_c": 6.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -0.7,
+          "min_obs_utc": "2026-12-22T23:00:00Z"
+        },
+        {
+          "id": "10453",
+          "name": "BROCKEN",
+          "max_c": 5.9,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -2.5,
+          "min_obs_utc": "2026-12-23T02:00:00Z"
         },
         {
           "id": "10827",
@@ -3134,36 +3182,12 @@
           "min_obs_utc": "2026-12-22T07:00:00Z"
         },
         {
-          "id": "10544",
-          "name": "WASSERKUPPE",
-          "max_c": 5.5,
-          "max_obs_utc": "2026-12-24T19:00:00Z",
-          "min_c": -0.7,
-          "min_obs_utc": "2026-12-22T17:00:00Z"
-        },
-        {
-          "id": "10836",
-          "name": "STOETTEN",
-          "max_c": 5.5,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": -0.7,
-          "min_obs_utc": "2026-12-22T23:00:00Z"
-        },
-        {
-          "id": "10557",
-          "name": "NEUHAUS A.R.",
-          "max_c": 5.4,
-          "max_obs_utc": "2026-12-24T21:00:00Z",
-          "min_c": -0.7,
-          "min_obs_utc": "2026-12-23T08:00:00Z"
-        },
-        {
-          "id": "10552",
-          "name": "SCHMUECKE",
-          "max_c": 5.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -1.2,
-          "min_obs_utc": "2026-12-23T06:00:00Z"
+          "id": "10818",
+          "name": "KLIPPENECK",
+          "max_c": 5.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -0.8,
+          "min_obs_utc": "2026-12-22T06:00:00Z"
         },
         {
           "id": "10962",
@@ -3174,36 +3198,20 @@
           "min_obs_utc": "2026-12-22T21:00:00Z"
         },
         {
-          "id": "10815",
-          "name": "FREUDENST.",
-          "max_c": 5.0,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": -0.6,
-          "min_obs_utc": "2026-12-22T05:00:00Z"
-        },
-        {
-          "id": "10453",
-          "name": "BROCKEN",
-          "max_c": 4.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -2.5,
-          "min_obs_utc": "2026-12-23T02:00:00Z"
-        },
-        {
-          "id": "10818",
-          "name": "KLIPPENECK",
-          "max_c": 4.8,
-          "max_obs_utc": "2026-12-24T21:00:00Z",
-          "min_c": -0.8,
-          "min_obs_utc": "2026-12-22T06:00:00Z"
-        },
-        {
           "id": "10574",
           "name": "CARLSFELD",
-          "max_c": 4.2,
-          "max_obs_utc": "2026-12-21T12:00:00Z",
+          "max_c": 4.9,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
           "min_c": -3.1,
           "min_obs_utc": "2026-12-22T22:00:00Z"
+        },
+        {
+          "id": "10908",
+          "name": "FELDBERG/S.",
+          "max_c": 3.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -3.6,
+          "min_obs_utc": "2026-12-23T18:00:00Z"
         },
         {
           "id": "10578",
@@ -3214,26 +3222,18 @@
           "min_obs_utc": "2026-12-23T04:00:00Z"
         },
         {
-          "id": "10908",
-          "name": "FELDBERG/S.",
-          "max_c": 2.8,
-          "max_obs_utc": "2026-12-25T05:00:00Z",
-          "min_c": -3.6,
-          "min_obs_utc": "2026-12-23T18:00:00Z"
-        },
-        {
           "id": "10791",
           "name": "GR.ARBER",
-          "max_c": 0.4,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
+          "max_c": 1.4,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -3.5,
           "min_obs_utc": "2026-12-23T05:00:00Z"
         },
         {
           "id": "10961",
           "name": "ZUGSPITZE",
-          "max_c": -5.0,
-          "max_obs_utc": "2026-12-25T08:00:00Z",
+          "max_c": -3.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
           "min_c": -13.2,
           "min_obs_utc": "2026-12-23T21:00:00Z"
         }
@@ -3309,6 +3309,22 @@
           "min_obs_utc": "2026-12-07T08:00:00Z"
         },
         {
+          "id": "10628",
+          "name": "GEISENHEIM",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -3.3,
+          "min_obs_utc": "2026-12-06T22:00:00Z"
+        },
+        {
+          "id": "10637",
+          "name": "FRANKFURT/M",
+          "max_c": 12.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.8,
+          "min_obs_utc": "2026-12-08T02:00:00Z"
+        },
+        {
           "id": "10424",
           "name": "WERL",
           "max_c": 12.3,
@@ -3327,10 +3343,26 @@
         {
           "id": "10400",
           "name": "DUESSELDORF",
-          "max_c": 12.1,
-          "max_obs_utc": "2026-12-16T12:00:00Z",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
           "min_c": -0.1,
           "min_obs_utc": "2026-12-07T02:00:00Z"
+        },
+        {
+          "id": "10519",
+          "name": "BONN-ROLEBER",
+          "max_c": 12.2,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.4,
+          "min_obs_utc": "2026-12-07T10:00:00Z"
+        },
+        {
+          "id": "10513",
+          "name": "KOELN/BONN",
+          "max_c": 12.0,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -3.3,
+          "min_obs_utc": "2026-12-06T00:00:00Z"
         },
         {
           "id": "10739",
@@ -3339,6 +3371,22 @@
           "max_obs_utc": "2026-12-15T12:00:00Z",
           "min_c": -4.9,
           "min_obs_utc": "2026-12-06T07:00:00Z"
+        },
+        {
+          "id": "10200",
+          "name": "EMDEN-FLUGPLATZ",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": -0.6,
+          "min_obs_utc": "2026-12-04T19:00:00Z"
+        },
+        {
+          "id": "10210",
+          "name": "FRIESOYTHE-ALTENOYTH",
+          "max_c": 11.8,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -0.6,
+          "min_obs_utc": "2026-12-07T04:00:00Z"
         },
         {
           "id": "10309",
@@ -3365,12 +3413,28 @@
           "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
+          "id": "10442",
+          "name": "ALFELD",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -3.6,
+          "min_obs_utc": "2026-12-05T21:00:00Z"
+        },
+        {
           "id": "10454",
           "name": "WERNIGERODE",
           "max_c": 11.7,
           "max_obs_utc": "2026-12-15T13:00:00Z",
           "min_c": -4.6,
           "min_obs_utc": "2026-12-06T03:00:00Z"
+        },
+        {
+          "id": "10520",
+          "name": "ANDERNACH",
+          "max_c": 11.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.3,
+          "min_obs_utc": "2026-12-05T21:00:00Z"
         },
         {
           "id": "10946",
@@ -3381,36 +3445,28 @@
           "min_obs_utc": "2026-12-05T07:00:00Z"
         },
         {
+          "id": "10224",
+          "name": "BREMEN",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.2,
+          "min_obs_utc": "2026-12-12T00:00:00Z"
+        },
+        {
+          "id": "10303",
+          "name": "LINGEN-BACCUM",
+          "max_c": 11.6,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": 0.4,
+          "min_obs_utc": "2026-12-12T01:00:00Z"
+        },
+        {
           "id": "10505",
           "name": "AACHEN-ORSBACH",
           "max_c": 11.6,
           "max_obs_utc": "2026-12-18T13:00:00Z",
           "min_c": -2.5,
           "min_obs_utc": "2026-12-07T09:00:00Z"
-        },
-        {
-          "id": "10513",
-          "name": "KOELN/BONN",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-16T11:00:00Z",
-          "min_c": -3.3,
-          "min_obs_utc": "2026-12-06T00:00:00Z"
-        },
-        {
-          "id": "10520",
-          "name": "ANDERNACH",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-15T13:00:00Z",
-          "min_c": -2.3,
-          "min_obs_utc": "2026-12-05T21:00:00Z"
-        },
-        {
-          "id": "10628",
-          "name": "GEISENHEIM",
-          "max_c": 11.6,
-          "max_obs_utc": "2026-12-24T13:00:00Z",
-          "min_c": -3.3,
-          "min_obs_utc": "2026-12-06T22:00:00Z"
         },
         {
           "id": "10738",
@@ -3421,12 +3477,68 @@
           "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
-          "id": "10303",
-          "name": "LINGEN-BACCUM",
+          "id": "10238",
+          "name": "BERGEN-HOHNE",
           "max_c": 11.5,
-          "max_obs_utc": "2026-12-25T07:00:00Z",
-          "min_c": 0.4,
-          "min_obs_utc": "2026-12-12T01:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.6,
+          "min_obs_utc": "2026-12-12T04:00:00Z"
+        },
+        {
+          "id": "10321",
+          "name": "DIEPHOLZ",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -1.0,
+          "min_obs_utc": "2026-12-01T07:00:00Z"
+        },
+        {
+          "id": "10338",
+          "name": "HANNOVER",
+          "max_c": 11.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.3,
+          "min_obs_utc": "2026-12-12T03:00:00Z"
+        },
+        {
+          "id": "10126",
+          "name": "WITTMUNDHAVEN",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": -1.2,
+          "min_obs_utc": "2026-12-04T21:00:00Z"
+        },
+        {
+          "id": "10312",
+          "name": "BELM",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T11:00:00Z",
+          "min_c": -1.1,
+          "min_obs_utc": "2026-12-06T03:00:00Z"
+        },
+        {
+          "id": "10348",
+          "name": "BRAUNSCHWG.",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -2.2,
+          "min_obs_utc": "2026-12-01T23:00:00Z"
+        },
+        {
+          "id": "10444",
+          "name": "GOETTINGEN",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -3.8,
+          "min_obs_utc": "2026-12-05T23:00:00Z"
+        },
+        {
+          "id": "10641",
+          "name": "OFFENBACH-WETTERPARK",
+          "max_c": 11.4,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -3.0,
+          "min_obs_utc": "2026-12-07T08:00:00Z"
         },
         {
           "id": "10963",
@@ -3437,20 +3549,28 @@
           "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
-          "id": "10200",
-          "name": "EMDEN-FLUGPLATZ",
+          "id": "10139",
+          "name": "BREMERVOERDE",
           "max_c": 11.3,
-          "max_obs_utc": "2026-12-15T11:00:00Z",
-          "min_c": -0.6,
-          "min_obs_utc": "2026-12-04T19:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.3,
+          "min_obs_utc": "2026-12-05T07:00:00Z"
         },
         {
-          "id": "10312",
-          "name": "BELM",
+          "id": "10334",
+          "name": "WUNSTORF",
           "max_c": 11.3,
-          "max_obs_utc": "2026-12-25T06:00:00Z",
-          "min_c": -1.1,
-          "min_obs_utc": "2026-12-06T03:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.2,
+          "min_obs_utc": "2026-12-06T08:00:00Z"
+        },
+        {
+          "id": "10343",
+          "name": "CELLE",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.5,
+          "min_obs_utc": "2026-12-06T04:00:00Z"
         },
         {
           "id": "10410",
@@ -3461,12 +3581,28 @@
           "min_obs_utc": "2026-12-07T08:00:00Z"
         },
         {
-          "id": "10210",
-          "name": "FRIESOYTHE-ALTENOYTH",
+          "id": "10439",
+          "name": "FRITZLAR",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.7,
+          "min_obs_utc": "2026-12-07T02:00:00Z"
+        },
+        {
+          "id": "10532",
+          "name": "GIESSEN",
+          "max_c": 11.3,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.6,
+          "min_obs_utc": "2026-12-07T22:00:00Z"
+        },
+        {
+          "id": "10235",
+          "name": "SOLTAU",
           "max_c": 11.2,
-          "max_obs_utc": "2026-12-15T11:00:00Z",
-          "min_c": -0.6,
-          "min_obs_utc": "2026-12-07T04:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -2.5,
+          "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
           "id": "10253",
@@ -3477,12 +3613,12 @@
           "min_obs_utc": "2026-12-05T07:00:00Z"
         },
         {
-          "id": "10321",
-          "name": "DIEPHOLZ",
+          "id": "10335",
+          "name": "BUECKEBURG",
           "max_c": 11.2,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -1.0,
-          "min_obs_utc": "2026-12-01T07:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.6,
+          "min_obs_utc": "2026-12-06T05:00:00Z"
         },
         {
           "id": "10361",
@@ -3509,12 +3645,28 @@
           "min_obs_utc": "2026-12-03T07:00:00Z"
         },
         {
+          "id": "10146",
+          "name": "QUICKBORN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -3.2,
+          "min_obs_utc": "2026-12-12T05:00:00Z"
+        },
+        {
           "id": "10147",
           "name": "HAMBURG-FU.",
           "max_c": 11.1,
           "max_obs_utc": "2026-12-15T17:00:00Z",
           "min_c": -3.6,
           "min_obs_utc": "2026-12-12T05:00:00Z"
+        },
+        {
+          "id": "10325",
+          "name": "BAD SALZUFLEN",
+          "max_c": 11.1,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.9,
+          "min_obs_utc": "2026-12-05T23:00:00Z"
         },
         {
           "id": "10430",
@@ -3525,36 +3677,12 @@
           "min_obs_utc": "2026-12-05T22:00:00Z"
         },
         {
-          "id": "10519",
-          "name": "BONN-ROLEBER",
-          "max_c": 11.1,
-          "max_obs_utc": "2026-12-16T12:00:00Z",
-          "min_c": -2.4,
-          "min_obs_utc": "2026-12-07T10:00:00Z"
-        },
-        {
-          "id": "10139",
-          "name": "BREMERVOERDE",
+          "id": "10441",
+          "name": "SCHAUENBURG-ELGERSH.",
           "max_c": 11.0,
-          "max_obs_utc": "2026-12-15T15:00:00Z",
-          "min_c": -2.3,
-          "min_obs_utc": "2026-12-05T07:00:00Z"
-        },
-        {
-          "id": "10146",
-          "name": "QUICKBORN",
-          "max_c": 11.0,
-          "max_obs_utc": "2026-12-15T17:00:00Z",
-          "min_c": -3.2,
-          "min_obs_utc": "2026-12-12T05:00:00Z"
-        },
-        {
-          "id": "10224",
-          "name": "BREMEN",
-          "max_c": 11.0,
-          "max_obs_utc": "2026-12-15T15:00:00Z",
-          "min_c": -2.2,
-          "min_obs_utc": "2026-12-12T00:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -4.7,
+          "min_obs_utc": "2026-12-06T05:00:00Z"
         },
         {
           "id": "10471",
@@ -3563,14 +3691,6 @@
           "max_obs_utc": "2026-12-16T13:00:00Z",
           "min_c": -2.6,
           "min_obs_utc": "2026-12-06T08:00:00Z"
-        },
-        {
-          "id": "10126",
-          "name": "WITTMUNDHAVEN",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-15T14:00:00Z",
-          "min_c": -1.2,
-          "min_obs_utc": "2026-12-04T21:00:00Z"
         },
         {
           "id": "10131",
@@ -3589,12 +3709,12 @@
           "min_obs_utc": "2026-12-13T21:00:00Z"
         },
         {
-          "id": "10325",
-          "name": "BAD SALZUFLEN",
+          "id": "10246",
+          "name": "FASSBERG",
           "max_c": 10.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -2.9,
-          "min_obs_utc": "2026-12-05T23:00:00Z"
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -3.0,
+          "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
           "id": "10476",
@@ -3603,14 +3723,6 @@
           "max_obs_utc": "2026-12-16T13:00:00Z",
           "min_c": -3.1,
           "min_obs_utc": "2026-12-06T07:00:00Z"
-        },
-        {
-          "id": "10641",
-          "name": "OFFENBACH-WETTERPARK",
-          "max_c": 10.9,
-          "max_obs_utc": "2026-12-16T13:00:00Z",
-          "min_c": -3.0,
-          "min_obs_utc": "2026-12-07T08:00:00Z"
         },
         {
           "id": "10142",
@@ -3637,14 +3749,6 @@
           "min_obs_utc": "2026-12-05T07:00:00Z"
         },
         {
-          "id": "10334",
-          "name": "WUNSTORF",
-          "max_c": 10.8,
-          "max_obs_utc": "2026-12-16T12:00:00Z",
-          "min_c": -2.2,
-          "min_obs_utc": "2026-12-06T08:00:00Z"
-        },
-        {
           "id": "10469",
           "name": "LEIPZIG/SCHKEUDITZ",
           "max_c": 10.8,
@@ -3653,28 +3757,12 @@
           "min_obs_utc": "2026-12-06T05:00:00Z"
         },
         {
-          "id": "10335",
-          "name": "BUECKEBURG",
+          "id": "10249",
+          "name": "BOIZENBURG",
           "max_c": 10.7,
-          "max_obs_utc": "2026-12-16T14:00:00Z",
-          "min_c": -2.6,
-          "min_obs_utc": "2026-12-06T05:00:00Z"
-        },
-        {
-          "id": "10338",
-          "name": "HANNOVER",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-15T13:00:00Z",
-          "min_c": -2.3,
-          "min_obs_utc": "2026-12-12T03:00:00Z"
-        },
-        {
-          "id": "10348",
-          "name": "BRAUNSCHWG.",
-          "max_c": 10.7,
-          "max_obs_utc": "2026-12-15T17:00:00Z",
-          "min_c": -2.2,
-          "min_obs_utc": "2026-12-01T23:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -2.5,
+          "min_obs_utc": "2026-12-06T02:00:00Z"
         },
         {
           "id": "10359",
@@ -3693,6 +3781,14 @@
           "min_obs_utc": "2026-12-02T00:00:00Z"
         },
         {
+          "id": "10433",
+          "name": "LUEDGE",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -4.6,
+          "min_obs_utc": "2026-12-06T02:00:00Z"
+        },
+        {
           "id": "10460",
           "name": "ARTERN",
           "max_c": 10.7,
@@ -3707,6 +3803,14 @@
           "max_obs_utc": "2026-12-16T13:00:00Z",
           "min_c": -3.0,
           "min_obs_utc": "2026-12-06T04:00:00Z"
+        },
+        {
+          "id": "10729",
+          "name": "MANNHEIM",
+          "max_c": 10.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -4.5,
+          "min_obs_utc": "2026-12-06T03:00:00Z"
         },
         {
           "id": "10865",
@@ -3781,46 +3885,6 @@
           "min_obs_utc": "2026-12-06T00:00:00Z"
         },
         {
-          "id": "10249",
-          "name": "BOIZENBURG",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-15T18:00:00Z",
-          "min_c": -2.5,
-          "min_obs_utc": "2026-12-06T02:00:00Z"
-        },
-        {
-          "id": "10433",
-          "name": "LUEDGE",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -4.6,
-          "min_obs_utc": "2026-12-06T02:00:00Z"
-        },
-        {
-          "id": "10442",
-          "name": "ALFELD",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-15T15:00:00Z",
-          "min_c": -3.6,
-          "min_obs_utc": "2026-12-05T21:00:00Z"
-        },
-        {
-          "id": "10637",
-          "name": "FRANKFURT/M",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-19T19:00:00Z",
-          "min_c": -2.8,
-          "min_obs_utc": "2026-12-08T02:00:00Z"
-        },
-        {
-          "id": "10729",
-          "name": "MANNHEIM",
-          "max_c": 10.5,
-          "max_obs_utc": "2026-12-16T14:00:00Z",
-          "min_c": -4.5,
-          "min_obs_utc": "2026-12-06T03:00:00Z"
-        },
-        {
           "id": "10038",
           "name": "HOHN",
           "max_c": 10.4,
@@ -3837,28 +3901,12 @@
           "min_obs_utc": "2026-12-12T03:00:00Z"
         },
         {
-          "id": "10235",
-          "name": "SOLTAU",
+          "id": "10542",
+          "name": "BAD HERSFELD",
           "max_c": 10.4,
-          "max_obs_utc": "2026-12-15T16:00:00Z",
-          "min_c": -2.5,
-          "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
-          "id": "10343",
-          "name": "CELLE",
-          "max_c": 10.4,
-          "max_obs_utc": "2026-12-15T14:00:00Z",
-          "min_c": -2.5,
-          "min_obs_utc": "2026-12-06T04:00:00Z"
-        },
-        {
-          "id": "10444",
-          "name": "GOETTINGEN",
-          "max_c": 10.4,
-          "max_obs_utc": "2026-12-16T12:00:00Z",
-          "min_c": -3.8,
-          "min_obs_utc": "2026-12-05T23:00:00Z"
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -3.5,
+          "min_obs_utc": "2026-12-07T01:00:00Z"
         },
         {
           "id": "10609",
@@ -3885,14 +3933,6 @@
           "min_obs_utc": "2026-12-05T14:00:00Z"
         },
         {
-          "id": "10238",
-          "name": "BERGEN-HOHNE",
-          "max_c": 10.3,
-          "max_obs_utc": "2026-12-15T15:00:00Z",
-          "min_c": -2.6,
-          "min_obs_utc": "2026-12-12T04:00:00Z"
-        },
-        {
           "id": "10356",
           "name": "UMMENDORF",
           "max_c": 10.3,
@@ -3907,22 +3947,6 @@
           "max_obs_utc": "2026-12-15T21:00:00Z",
           "min_c": -2.7,
           "min_obs_utc": "2026-12-06T08:00:00Z"
-        },
-        {
-          "id": "10439",
-          "name": "FRITZLAR",
-          "max_c": 10.3,
-          "max_obs_utc": "2026-12-16T13:00:00Z",
-          "min_c": -2.7,
-          "min_obs_utc": "2026-12-07T02:00:00Z"
-        },
-        {
-          "id": "10441",
-          "name": "SCHAUENBURG-ELGERSH.",
-          "max_c": 10.3,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -4.7,
-          "min_obs_utc": "2026-12-06T05:00:00Z"
         },
         {
           "id": "10565",
@@ -3941,6 +3965,22 @@
           "min_obs_utc": "2026-12-05T04:00:00Z"
         },
         {
+          "id": "10033",
+          "name": "FLENSBURG",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -1.7,
+          "min_obs_utc": "2026-12-05T10:00:00Z"
+        },
+        {
+          "id": "10129",
+          "name": "BREMERHAVEN",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -2.4,
+          "min_obs_utc": "2026-12-05T05:00:00Z"
+        },
+        {
           "id": "10162",
           "name": "SCHWERIN",
           "max_c": 10.2,
@@ -3949,20 +3989,20 @@
           "min_obs_utc": "2026-12-05T21:00:00Z"
         },
         {
-          "id": "10033",
-          "name": "FLENSBURG",
-          "max_c": 10.1,
-          "max_obs_utc": "2026-12-16T11:00:00Z",
-          "min_c": -1.7,
-          "min_obs_utc": "2026-12-05T10:00:00Z"
+          "id": "10418",
+          "name": "LUEDENSCHEID",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T12:00:00Z",
+          "min_c": -4.5,
+          "min_obs_utc": "2026-12-07T00:00:00Z"
         },
         {
-          "id": "10129",
-          "name": "BREMERHAVEN",
-          "max_c": 10.1,
-          "max_obs_utc": "2026-12-24T03:00:00Z",
-          "min_c": -2.4,
-          "min_obs_utc": "2026-12-05T05:00:00Z"
+          "id": "10449",
+          "name": "LEINEFELDE",
+          "max_c": 10.2,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -6.7,
+          "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
           "id": "10152",
@@ -4045,6 +4085,14 @@
           "min_obs_utc": "2026-12-12T00:00:00Z"
         },
         {
+          "id": "10113",
+          "name": "NORDERNEY",
+          "max_c": 10.0,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": -1.3,
+          "min_obs_utc": "2026-12-05T00:00:00Z"
+        },
+        {
           "id": "10124",
           "name": "LEUCHTTURM A. WESER",
           "max_c": 10.0,
@@ -4061,14 +4109,6 @@
           "min_obs_utc": "2026-12-05T10:00:00Z"
         },
         {
-          "id": "10246",
-          "name": "FASSBERG",
-          "max_c": 10.0,
-          "max_obs_utc": "2026-12-15T16:00:00Z",
-          "min_c": -3.0,
-          "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
           "id": "10499",
           "name": "GOERLITZ",
           "max_c": 10.0,
@@ -4077,12 +4117,12 @@
           "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
-          "id": "10532",
-          "name": "GIESSEN",
+          "id": "10655",
+          "name": "WUERZBURG",
           "max_c": 10.0,
-          "max_obs_utc": "2026-12-15T12:00:00Z",
-          "min_c": -2.6,
-          "min_obs_utc": "2026-12-07T22:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -5.2,
+          "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
           "id": "10837",
@@ -4107,6 +4147,14 @@
           "max_obs_utc": "2026-12-15T14:00:00Z",
           "min_c": -5.1,
           "min_obs_utc": "2026-12-02T01:00:00Z"
+        },
+        {
+          "id": "10022",
+          "name": "LECK",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -3.3,
+          "min_obs_utc": "2026-12-04T07:00:00Z"
         },
         {
           "id": "10035",
@@ -4139,6 +4187,14 @@
           "max_obs_utc": "2026-12-15T21:00:00Z",
           "min_c": -3.7,
           "min_obs_utc": "2026-12-13T00:00:00Z"
+        },
+        {
+          "id": "10658",
+          "name": "KISSINGEN",
+          "max_c": 9.9,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -5.7,
+          "min_obs_utc": "2026-12-06T06:00:00Z"
         },
         {
           "id": "10733",
@@ -4179,6 +4235,22 @@
           "max_obs_utc": "2026-12-24T14:00:00Z",
           "min_c": -5.7,
           "min_obs_utc": "2026-12-07T07:00:00Z"
+        },
+        {
+          "id": "10537",
+          "name": "NEU-ULRICHSTEIN",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": -3.7,
+          "min_obs_utc": "2026-12-07T01:00:00Z"
+        },
+        {
+          "id": "10540",
+          "name": "EISENACH",
+          "max_c": 9.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -4.9,
+          "min_obs_utc": "2026-12-07T06:00:00Z"
         },
         {
           "id": "10554",
@@ -4261,20 +4333,20 @@
           "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
+          "id": "10458",
+          "name": "HARZGERODE",
+          "max_c": 9.7,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -6.7,
+          "min_obs_utc": "2026-12-06T07:00:00Z"
+        },
+        {
           "id": "10488",
           "name": "DRESDEN/FLUGHAFEN",
           "max_c": 9.7,
           "max_obs_utc": "2026-12-17T12:00:00Z",
           "min_c": -3.7,
           "min_obs_utc": "2026-12-06T08:00:00Z"
-        },
-        {
-          "id": "10542",
-          "name": "BAD HERSFELD",
-          "max_c": 9.7,
-          "max_obs_utc": "2026-12-16T13:00:00Z",
-          "min_c": -3.5,
-          "min_obs_utc": "2026-12-07T01:00:00Z"
         },
         {
           "id": "10863",
@@ -4309,12 +4381,44 @@
           "min_obs_utc": "2026-12-07T07:00:00Z"
         },
         {
+          "id": "10618",
+          "name": "IDAR-OBERSTEIN",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -5.2,
+          "min_obs_utc": "2026-12-08T02:00:00Z"
+        },
+        {
+          "id": "10675",
+          "name": "BAMBERG",
+          "max_c": 9.6,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -4.3,
+          "min_obs_utc": "2026-12-08T04:00:00Z"
+        },
+        {
+          "id": "10020",
+          "name": "LIST/SYLT",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -1.0,
+          "min_obs_utc": "2026-12-05T05:00:00Z"
+        },
+        {
           "id": "10368",
           "name": "WIESENBURG",
           "max_c": 9.5,
           "max_obs_utc": "2026-12-15T18:00:00Z",
           "min_c": -3.8,
           "min_obs_utc": "2026-12-06T06:00:00Z"
+        },
+        {
+          "id": "10452",
+          "name": "BRAUNLAGE",
+          "max_c": 9.5,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -3.5,
+          "min_obs_utc": "2026-12-04T19:00:00Z"
         },
         {
           "id": "10567",
@@ -4325,60 +4429,12 @@
           "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
-          "id": "10655",
-          "name": "WUERZBURG",
-          "max_c": 9.5,
-          "max_obs_utc": "2026-12-16T13:00:00Z",
-          "min_c": -5.2,
-          "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
           "id": "10747",
           "name": "KAISERSBACH-CRONHUET",
           "max_c": 9.5,
           "max_obs_utc": "2026-12-17T12:00:00Z",
           "min_c": -6.4,
           "min_obs_utc": "2026-12-07T08:00:00Z"
-        },
-        {
-          "id": "10022",
-          "name": "LECK",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T00:00:00Z",
-          "min_c": -3.3,
-          "min_obs_utc": "2026-12-04T07:00:00Z"
-        },
-        {
-          "id": "10113",
-          "name": "NORDERNEY",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-18T18:00:00Z",
-          "min_c": -1.3,
-          "min_obs_utc": "2026-12-05T00:00:00Z"
-        },
-        {
-          "id": "10418",
-          "name": "LUEDENSCHEID",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -4.5,
-          "min_obs_utc": "2026-12-07T00:00:00Z"
-        },
-        {
-          "id": "10658",
-          "name": "KISSINGEN",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-24T12:00:00Z",
-          "min_c": -5.7,
-          "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
-          "id": "10675",
-          "name": "BAMBERG",
-          "max_c": 9.4,
-          "max_obs_utc": "2026-12-15T14:00:00Z",
-          "min_c": -4.3,
-          "min_obs_utc": "2026-12-08T04:00:00Z"
         },
         {
           "id": "10856",
@@ -4405,12 +4461,12 @@
           "min_obs_utc": "2026-12-13T23:00:00Z"
         },
         {
-          "id": "10540",
-          "name": "EISENACH",
+          "id": "10548",
+          "name": "MEININGEN",
           "max_c": 9.3,
-          "max_obs_utc": "2026-12-24T09:00:00Z",
-          "min_c": -4.9,
-          "min_obs_utc": "2026-12-07T06:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -6.5,
+          "min_obs_utc": "2026-12-06T05:00:00Z"
         },
         {
           "id": "10704",
@@ -4421,14 +4477,6 @@
           "min_obs_utc": "2026-12-08T03:00:00Z"
         },
         {
-          "id": "10020",
-          "name": "LIST/SYLT",
-          "max_c": 9.2,
-          "max_obs_utc": "2026-12-15T10:00:00Z",
-          "min_c": -1.0,
-          "min_obs_utc": "2026-12-05T05:00:00Z"
-        },
-        {
           "id": "10093",
           "name": "PUTBUS",
           "max_c": 9.2,
@@ -4437,36 +4485,12 @@
           "min_obs_utc": "2026-12-14T07:00:00Z"
         },
         {
-          "id": "10449",
-          "name": "LEINEFELDE",
-          "max_c": 9.2,
-          "max_obs_utc": "2026-12-15T14:00:00Z",
-          "min_c": -6.7,
-          "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
           "id": "10761",
           "name": "WEISSENBURG-EMETZH.",
           "max_c": 9.2,
           "max_obs_utc": "2026-12-15T14:00:00Z",
           "min_c": -4.6,
           "min_obs_utc": "2026-12-07T08:00:00Z"
-        },
-        {
-          "id": "10537",
-          "name": "NEU-ULRICHSTEIN",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-24T18:00:00Z",
-          "min_c": -3.7,
-          "min_obs_utc": "2026-12-07T01:00:00Z"
-        },
-        {
-          "id": "10618",
-          "name": "IDAR-OBERSTEIN",
-          "max_c": 9.1,
-          "max_obs_utc": "2026-12-16T14:00:00Z",
-          "min_c": -5.2,
-          "min_obs_utc": "2026-12-08T02:00:00Z"
         },
         {
           "id": "10646",
@@ -4493,12 +4517,12 @@
           "min_obs_utc": "2026-12-05T14:00:00Z"
         },
         {
-          "id": "10458",
-          "name": "HARZGERODE",
+          "id": "10526",
+          "name": "B.MARIENBG.",
           "max_c": 9.0,
-          "max_obs_utc": "2026-12-15T13:00:00Z",
-          "min_c": -6.7,
-          "min_obs_utc": "2026-12-06T07:00:00Z"
+          "max_obs_utc": "2026-12-25T13:00:00Z",
+          "min_c": -5.9,
+          "min_obs_utc": "2026-12-06T20:00:00Z"
         },
         {
           "id": "10706",
@@ -4541,6 +4565,14 @@
           "min_obs_utc": "2026-12-07T00:00:00Z"
         },
         {
+          "id": "10671",
+          "name": "LAUTERTAL-OBERLAUTER",
+          "max_c": 8.9,
+          "max_obs_utc": "2026-12-25T16:00:00Z",
+          "min_c": -5.9,
+          "min_obs_utc": "2026-12-06T07:00:00Z"
+        },
+        {
           "id": "10091",
           "name": "ARKONA",
           "max_c": 8.8,
@@ -4555,6 +4587,22 @@
           "max_obs_utc": "2026-12-15T23:00:00Z",
           "min_c": -6.5,
           "min_obs_utc": "2026-12-14T07:00:00Z"
+        },
+        {
+          "id": "10564",
+          "name": "SCHLEIZ",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -6.0,
+          "min_obs_utc": "2026-12-06T00:00:00Z"
+        },
+        {
+          "id": "10569",
+          "name": "PLAUEN",
+          "max_c": 8.8,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -7.4,
+          "min_obs_utc": "2026-12-06T04:00:00Z"
         },
         {
           "id": "10724",
@@ -4613,20 +4661,12 @@
           "min_obs_utc": "2026-12-08T03:00:00Z"
         },
         {
-          "id": "10526",
-          "name": "B.MARIENBG.",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -5.9,
-          "min_obs_utc": "2026-12-06T20:00:00Z"
-        },
-        {
-          "id": "10548",
-          "name": "MEININGEN",
-          "max_c": 8.5,
-          "max_obs_utc": "2026-12-24T20:00:00Z",
-          "min_c": -6.5,
-          "min_obs_utc": "2026-12-06T05:00:00Z"
+          "id": "10776",
+          "name": "REGENSBURG",
+          "max_c": 8.6,
+          "max_obs_utc": "2026-12-25T15:00:00Z",
+          "min_c": -4.5,
+          "min_obs_utc": "2026-12-02T07:00:00Z"
         },
         {
           "id": "10765",
@@ -4645,36 +4685,20 @@
           "min_obs_utc": "2026-12-08T03:00:00Z"
         },
         {
-          "id": "10776",
-          "name": "REGENSBURG",
-          "max_c": 8.4,
-          "max_obs_utc": "2026-12-15T14:00:00Z",
-          "min_c": -4.5,
-          "min_obs_utc": "2026-12-02T07:00:00Z"
-        },
-        {
-          "id": "10452",
-          "name": "BRAUNLAGE",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-18T14:00:00Z",
-          "min_c": -3.5,
-          "min_obs_utc": "2026-12-04T19:00:00Z"
-        },
-        {
           "id": "10616",
           "name": "HAHN",
-          "max_c": 8.2,
-          "max_obs_utc": "2026-12-10T13:00:00Z",
+          "max_c": 8.3,
+          "max_obs_utc": "2026-12-25T13:00:00Z",
           "min_c": -6.4,
           "min_obs_utc": "2026-12-07T08:00:00Z"
         },
         {
-          "id": "10671",
-          "name": "LAUTERTAL-OBERLAUTER",
-          "max_c": 8.1,
-          "max_obs_utc": "2026-12-24T22:00:00Z",
-          "min_c": -5.9,
-          "min_obs_utc": "2026-12-06T07:00:00Z"
+          "id": "10771",
+          "name": "KUEMMERSBRUCK",
+          "max_c": 8.3,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -5.3,
+          "min_obs_utc": "2026-12-08T04:00:00Z"
         },
         {
           "id": "10453",
@@ -4685,20 +4709,28 @@
           "min_obs_utc": "2026-12-12T05:00:00Z"
         },
         {
-          "id": "10569",
-          "name": "PLAUEN",
-          "max_c": 8.0,
-          "max_obs_utc": "2026-12-25T00:00:00Z",
-          "min_c": -7.4,
-          "min_obs_utc": "2026-12-06T04:00:00Z"
-        },
-        {
           "id": "10591",
           "name": "LICHTENHAIN",
           "max_c": 8.0,
           "max_obs_utc": "2026-12-16T13:00:00Z",
           "min_c": -5.2,
           "min_obs_utc": "2026-12-02T03:00:00Z"
+        },
+        {
+          "id": "10688",
+          "name": "WEIDEN",
+          "max_c": 8.0,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -6.7,
+          "min_obs_utc": "2026-12-06T07:00:00Z"
+        },
+        {
+          "id": "10686",
+          "name": "WUNSIEDEL-SCHOENBRUN",
+          "max_c": 7.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -7.9,
+          "min_obs_utc": "2026-12-08T01:00:00Z"
         },
         {
           "id": "10579",
@@ -4709,12 +4741,12 @@
           "min_obs_utc": "2026-12-05T06:00:00Z"
         },
         {
-          "id": "10771",
-          "name": "KUEMMERSBRUCK",
+          "id": "10685",
+          "name": "HOF",
           "max_c": 7.7,
-          "max_obs_utc": "2026-12-15T13:00:00Z",
-          "min_c": -5.3,
-          "min_obs_utc": "2026-12-08T04:00:00Z"
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -6.8,
+          "min_obs_utc": "2026-12-07T21:00:00Z"
         },
         {
           "id": "10544",
@@ -4725,19 +4757,11 @@
           "min_obs_utc": "2026-12-08T00:00:00Z"
         },
         {
-          "id": "10564",
-          "name": "SCHLEIZ",
-          "max_c": 7.6,
-          "max_obs_utc": "2026-12-17T14:00:00Z",
-          "min_c": -6.0,
-          "min_obs_utc": "2026-12-06T00:00:00Z"
-        },
-        {
-          "id": "10685",
-          "name": "HOF",
-          "max_c": 7.3,
-          "max_obs_utc": "2026-12-17T14:00:00Z",
-          "min_c": -6.8,
+          "id": "10427",
+          "name": "K.ASTEN",
+          "max_c": 7.4,
+          "max_obs_utc": "2026-12-25T14:00:00Z",
+          "min_c": -2.9,
           "min_obs_utc": "2026-12-07T21:00:00Z"
         },
         {
@@ -4755,22 +4779,6 @@
           "max_obs_utc": "2026-12-04T12:00:00Z",
           "min_c": -7.9,
           "min_obs_utc": "2026-12-02T19:00:00Z"
-        },
-        {
-          "id": "10686",
-          "name": "WUNSIEDEL-SCHOENBRUN",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": -7.9,
-          "min_obs_utc": "2026-12-08T01:00:00Z"
-        },
-        {
-          "id": "10688",
-          "name": "WEIDEN",
-          "max_c": 7.1,
-          "max_obs_utc": "2026-12-24T23:00:00Z",
-          "min_c": -6.7,
-          "min_obs_utc": "2026-12-06T07:00:00Z"
         },
         {
           "id": "10777",
@@ -4797,14 +4805,6 @@
           "min_obs_utc": "2026-12-06T04:00:00Z"
         },
         {
-          "id": "10427",
-          "name": "K.ASTEN",
-          "max_c": 6.9,
-          "max_obs_utc": "2026-12-25T09:00:00Z",
-          "min_c": -2.9,
-          "min_obs_utc": "2026-12-07T21:00:00Z"
-        },
-        {
           "id": "10552",
           "name": "SCHMUECKE",
           "max_c": 6.8,
@@ -4813,20 +4813,20 @@
           "min_obs_utc": "2026-12-08T07:00:00Z"
         },
         {
+          "id": "10557",
+          "name": "NEUHAUS A.R.",
+          "max_c": 6.8,
+          "max_obs_utc": "2026-12-25T17:00:00Z",
+          "min_c": -4.7,
+          "min_obs_utc": "2026-12-08T02:00:00Z"
+        },
+        {
           "id": "10782",
           "name": "WALDMUENCHEN",
           "max_c": 6.8,
           "max_obs_utc": "2026-12-24T20:00:00Z",
           "min_c": -8.0,
           "min_obs_utc": "2026-12-06T06:00:00Z"
-        },
-        {
-          "id": "10557",
-          "name": "NEUHAUS A.R.",
-          "max_c": 6.1,
-          "max_obs_utc": "2026-12-06T13:00:00Z",
-          "min_c": -4.7,
-          "min_obs_utc": "2026-12-08T02:00:00Z"
         },
         {
           "id": "10791",
