@@ -665,6 +665,14 @@
       "name": "LUEDGE",
       "samples": 24
     },
+    "10435": {
+      "max_c": 7.2,
+      "max_obs_utc": "2026-12-28T17:00:00Z",
+      "min_c": 6.5,
+      "min_obs_utc": "2026-12-28T23:00:00Z",
+      "name": "WARBURG",
+      "samples": 7
+    },
     "10439": {
       "max_c": 9.7,
       "max_obs_utc": "2026-12-28T12:00:00Z",
@@ -1618,5 +1626,5 @@
       "samples": 24
     }
   },
-  "updated_utc": "2026-12-29T01:47:36Z"
+  "updated_utc": "2026-12-29T17:55:43Z"
 }
